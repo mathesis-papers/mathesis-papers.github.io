@@ -2195,6 +2195,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "human-in-the-loop-automated-research",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24626945",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24626945/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Lemma 2",
@@ -4577,6 +4589,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-28T11:31:08.821194803Z",
+  "generated_at": "2026-11-28T12:36:29.544605339Z",
   "schema": "mathesis.materials-index.v1"
 }
