@@ -3055,6 +3055,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "manna-mandal-tura-2026-cograph-distance-left-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/manna-mandal-tura-2026-cograph-distance-left-gap",
+      "site_url": "https://papers.trureturing.org/manna-mandal-tura-2026-cograph-distance-left-gap/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "markey-five-site-growth-identity",
       "kind": "collected",
       "reading": {},
@@ -4266,6 +4278,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "shevelev-2012-conjecture-40",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/shevelev-2012-conjecture-40",
+      "site_url": "https://papers.trureturing.org/shevelev-2012-conjecture-40/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "slbd2026",
       "kind": "collected",
       "reading": {},
@@ -4733,6 +4757,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T14:32:19.345291469Z",
+  "generated_at": "2026-11-29T15:42:39.693252901Z",
   "schema": "mathesis.materials-index.v1"
 }
