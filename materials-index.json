@@ -1933,6 +1933,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin228502",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hardin228502",
+      "site_url": "https://papers.trureturing.org/hardin228502/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin229532-one-defect-recurrence",
       "kind": "collected",
       "reading": {},
@@ -4661,6 +4673,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T10:32:13.017838106Z",
+  "generated_at": "2026-11-29T11:32:03.154393892Z",
   "schema": "mathesis.materials-index.v1"
 }
