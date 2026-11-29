@@ -1969,6 +1969,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin203980",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hardin203980",
+      "site_url": "https://papers.trureturing.org/hardin203980/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin228502",
       "kind": "collected",
       "reading": {},
@@ -2034,6 +2046,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/hardin233163-king-arrays",
       "site_url": "https://papers.trureturing.org/hardin233163-king-arrays/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hardin233261-antidiagonal-recurrence",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hardin233261-antidiagonal-recurrence",
+      "site_url": "https://papers.trureturing.org/hardin233261-antidiagonal-recurrence/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -3999,6 +4023,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a386381-ordinary-euler-totient-propagation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/oeis-a386381-ordinary-euler-totient-propagation",
+      "site_url": "https://papers.trureturing.org/oeis-a386381-ordinary-euler-totient-propagation/",
+      "slides": [],
+      "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a391810-alternating-jacobsthal",
       "kind": "collected",
       "reading": {
@@ -4817,6 +4853,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T19:32:55.15185119Z",
+  "generated_at": "2026-11-29T21:34:00.807020289Z",
   "schema": "mathesis.materials-index.v1"
 }
