@@ -1618,6 +1618,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hagele-2026-refined-bmv-84-all-dimensions",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hagele-2026-refined-bmv-84-all-dimensions",
+      "site_url": "https://papers.trureturing.org/hagele-2026-refined-bmv-84-all-dimensions/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "han-pedon-metallic-hankel-quasipolynomial",
       "kind": "collected",
       "reading": {},
@@ -3418,6 +3430,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mehat-2026-problem-92-orthogonality-products",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/mehat-2026-problem-92-orthogonality-products",
+      "site_url": "https://papers.trureturing.org/mehat-2026-problem-92-orthogonality-products/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mertens-2024-grid-cylinder-joint-growth",
       "kind": "collected",
       "reading": {},
@@ -4769,6 +4793,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T16:32:34.564953682Z",
+  "generated_at": "2026-11-29T17:32:37.814495003Z",
   "schema": "mathesis.materials-index.v1"
 }
