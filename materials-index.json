@@ -3897,6 +3897,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a358588-ordered-rooted-trees",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/oeis-a358588-ordered-rooted-trees",
+      "site_url": "https://papers.trureturing.org/oeis-a358588-ordered-rooted-trees/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a378258-hanna-mod-six",
       "kind": "collected",
       "reading": {},
@@ -4757,6 +4769,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T15:42:39.693252901Z",
+  "generated_at": "2026-11-29T16:32:34.564953682Z",
   "schema": "mathesis.materials-index.v1"
 }
