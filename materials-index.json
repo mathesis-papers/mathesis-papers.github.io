@@ -1468,6 +1468,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "garber-et-al-2026-tamari-boolean-antichains",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/garber-et-al-2026-tamari-boolean-antichains",
+      "site_url": "https://papers.trureturing.org/garber-et-al-2026-tamari-boolean-antichains/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1",
@@ -4182,6 +4194,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "sheffield-xi-2025-conjecture-1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/sheffield-xi-2025-conjecture-1",
+      "site_url": "https://papers.trureturing.org/sheffield-xi-2025-conjecture-1/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "slbd2026",
       "kind": "collected",
       "reading": {},
@@ -4637,6 +4661,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T09:31:47.254399883Z",
+  "generated_at": "2026-11-29T10:32:13.017838106Z",
   "schema": "mathesis.materials-index.v1"
 }
