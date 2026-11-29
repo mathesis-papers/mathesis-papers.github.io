@@ -1836,6 +1836,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin-a235281-diagonal-recurrence",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hardin-a235281-diagonal-recurrence",
+      "site_url": "https://papers.trureturing.org/hardin-a235281-diagonal-recurrence/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin-barker-a202330",
       "kind": "collected",
       "reading": {},
@@ -3834,6 +3846,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a177775-ordinary-coefficient-parity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/oeis-a177775-ordinary-coefficient-parity",
+      "site_url": "https://papers.trureturing.org/oeis-a177775-ordinary-coefficient-parity/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a188475-original-shifted-hankel",
       "kind": "collected",
       "reading": {},
@@ -4793,6 +4817,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T18:34:40.111745797Z",
+  "generated_at": "2026-11-29T19:32:55.15185119Z",
   "schema": "mathesis.materials-index.v1"
 }
