@@ -856,6 +856,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "cambie-jooken-wagner-mean-order-comparison",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/cambie-jooken-wagner-mean-order-comparison",
+      "site_url": "https://papers.trureturing.org/cambie-jooken-wagner-mean-order-comparison/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "central-edges",
       "kind": "collected",
       "reading": {
@@ -4146,6 +4158,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "rather-2026-zero-divisor-problem-one",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/rather-2026-zero-divisor-problem-one",
+      "site_url": "https://papers.trureturing.org/rather-2026-zero-divisor-problem-one/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "rowland-sistos-barron-2025-rank-sequences",
       "kind": "collected",
       "reading": {},
@@ -4697,6 +4721,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T12:36:22.723097457Z",
+  "generated_at": "2026-11-29T13:32:01.609786354Z",
   "schema": "mathesis.materials-index.v1"
 }
