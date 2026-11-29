@@ -3358,6 +3358,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mayumi-kimura-ohno-chruscinski-2024-weighted-bottcher-wenzel-ii",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/mayumi-kimura-ohno-chruscinski-2024-weighted-bottcher-wenzel-ii",
+      "site_url": "https://papers.trureturing.org/mayumi-kimura-ohno-chruscinski-2024-weighted-bottcher-wenzel-ii/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mccormack-zelinsky-2023-question-38",
       "kind": "collected",
       "reading": {},
@@ -4721,6 +4733,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T13:32:01.609786354Z",
+  "generated_at": "2026-11-29T14:32:19.345291469Z",
   "schema": "mathesis.materials-index.v1"
 }
