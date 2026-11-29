@@ -2906,6 +2906,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "li-ganesh-perfect-latin-dimension",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/li-ganesh-perfect-latin-dimension",
+      "site_url": "https://papers.trureturing.org/li-ganesh-perfect-latin-dimension/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "li-poon-sze-2011-p2-realignment-gap",
       "kind": "collected",
       "reading": {},
@@ -4230,6 +4242,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "sloane329512",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/sloane329512",
+      "site_url": "https://papers.trureturing.org/sloane329512/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "sp322844-serpentine",
       "kind": "collected",
       "reading": {},
@@ -4673,6 +4697,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T11:32:03.154393892Z",
+  "generated_at": "2026-11-29T12:36:22.723097457Z",
   "schema": "mathesis.materials-index.v1"
 }
