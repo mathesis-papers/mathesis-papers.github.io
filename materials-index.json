@@ -1952,52 +1952,15 @@
       "visualizations": []
     },
     {
-      "formalization_requests": [
-        {
-          "label": "Lemma 1",
-          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/222"
-        },
-        {
-          "label": "Corollary 2; Theorem 1",
-          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/223"
-        },
-        {
-          "label": "Corollary 1",
-          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/224"
-        }
-      ],
+      "formalization_requests": [],
       "id": "hardin-barker-a209723-edge-differences",
       "kind": "collected",
-      "reading": {
-        "en": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/en/",
-        "zh": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/zh/"
-      },
+      "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23903300",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/",
-      "slides": [
-        {
-          "id": "seminar",
-          "language": "en",
-          "notes_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/slides/seminar/hardin-barker-a209723-edge-differences-seminar-en-notes.pdf",
-          "pdf_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/slides/seminar/hardin-barker-a209723-edge-differences-seminar-en.pdf"
-        },
-        {
-          "id": "seminar",
-          "language": "zh",
-          "notes_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/slides/seminar/hardin-barker-a209723-edge-differences-seminar-zh-notes.pdf",
-          "pdf_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/slides/seminar/hardin-barker-a209723-edge-differences-seminar-zh.pdf"
-        }
-      ],
-      "version": 2,
-      "videos": [
-        {
-          "id": "001-two-stars-narrated_720p",
-          "mp4_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/films/001-two-stars/hardin-barker-a209723-edge-differences_001_720p_narrated.mp4",
-          "poster_url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/films/001-two-stars/poster.jpg",
-          "title": "Two stars count the grids",
-          "url": "https://papers.trureturing.org/10.5281-zenodo.23903300/hardin-barker-a209723-edge-differences/films/#001-two-stars"
-        }
-      ],
+      "slides": [],
+      "version": 6,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -5066,6 +5029,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-30T17:57:18.065859603Z",
+  "generated_at": "2026-11-30T19:17:09.090268441Z",
   "schema": "mathesis.materials-index.v1"
 }
