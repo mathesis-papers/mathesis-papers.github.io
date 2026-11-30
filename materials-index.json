@@ -3103,6 +3103,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mandal-neetu-dicyclic-question-63-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/mandal-neetu-dicyclic-question-63-refutation",
+      "site_url": "https://papers.trureturing.org/mandal-neetu-dicyclic-question-63-refutation/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "manju-sharma-outer-twisted-derivations",
       "kind": "collected",
       "reading": {},
@@ -4877,6 +4889,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T23:07:38.814167183Z",
+  "generated_at": "2026-11-29T23:59:37.189487857Z",
   "schema": "mathesis.materials-index.v1"
 }
