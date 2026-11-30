@@ -714,6 +714,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "bohac-2025-qram-count-statistic-insufficiency",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/bohac-2025-qram-count-statistic-insufficiency",
+      "site_url": "https://papers.trureturing.org/bohac-2025-qram-count-statistic-insufficiency/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bonamagarichey-2026-extremal-frequency",
       "kind": "collected",
       "reading": {},
@@ -5029,6 +5041,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-30T19:17:09.090268441Z",
+  "generated_at": "2026-11-30T21:42:43.868960927Z",
   "schema": "mathesis.materials-index.v1"
 }
