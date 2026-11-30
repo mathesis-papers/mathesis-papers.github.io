@@ -3892,6 +3892,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "norton-threshold-differences",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/norton-threshold-differences",
+      "site_url": "https://papers.trureturing.org/norton-threshold-differences/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "notik-singer-chamber",
       "kind": "collected",
       "reading": {},
@@ -5054,6 +5066,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-30T16:39:30.637716098Z",
+  "generated_at": "2026-11-30T17:57:18.065859603Z",
   "schema": "mathesis.materials-index.v1"
 }
