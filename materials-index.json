@@ -1469,6 +1469,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "gahramanov-mammadov-2026-pais-odd-poisson",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/gahramanov-mammadov-2026-pais-odd-poisson",
+      "site_url": "https://papers.trureturing.org/gahramanov-mammadov-2026-pais-odd-poisson/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "gangloff-guillon-oprocha-circle-finite-positive-expansivity",
       "kind": "collected",
       "reading": {},
@@ -4161,6 +4173,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "ortega-pena-ancavil-2026-question-5-2-straight",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/ortega-pena-ancavil-2026-question-5-2-straight",
+      "site_url": "https://papers.trureturing.org/ortega-pena-ancavil-2026-question-5-2-straight/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oudra-a248186-cubic-floor",
       "kind": "collected",
       "reading": {},
@@ -4889,6 +4913,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-29T23:59:37.189487857Z",
+  "generated_at": "2026-11-30T02:34:06.24669011Z",
   "schema": "mathesis.materials-index.v1"
 }
