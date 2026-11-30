@@ -1514,6 +1514,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "flores-peltola-2018-jones-wenzl-generation-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/flores-peltola-2018-jones-wenzl-generation-refutation",
+      "site_url": "https://papers.trureturing.org/flores-peltola-2018-jones-wenzl-generation-refutation/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "gahramanov-mammadov-2026-pais-odd-poisson",
       "kind": "collected",
       "reading": {},
@@ -2408,6 +2420,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/hwang-kim-2024-near-order-log-euclidean-wasserstein",
+      "site_url": "https://papers.trureturing.org/hwang-kim-2024-near-order-log-euclidean-wasserstein/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Lemma 2",
@@ -3066,6 +3090,18 @@
       "site_url": "https://papers.trureturing.org/li-ganesh-perfect-latin-dimension/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "li-guo-signless-laplacian",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/li-guo-signless-laplacian",
+      "site_url": "https://papers.trureturing.org/li-guo-signless-laplacian/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -5018,6 +5054,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-11-30T14:36:31.3689555Z",
+  "generated_at": "2026-11-30T16:39:30.637716098Z",
   "schema": "mathesis.materials-index.v1"
 }
