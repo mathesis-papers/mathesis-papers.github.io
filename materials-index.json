@@ -1784,7 +1784,7 @@
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24407817",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407817/",
       "slides": [],
-      "version": 2,
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -5041,6 +5041,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-01T00:29:38.771728216Z",
+  "generated_at": "2026-12-01T01:28:08.741036382Z",
   "schema": "mathesis.materials-index.v1"
 }
