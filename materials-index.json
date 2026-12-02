@@ -3130,6 +3130,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lyudogovskiy-2026-dimension-jump",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24725238-lyudogovskiy-s-local-simplex-dimension-jump-problem",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24725238-lyudogovskiy-s-local-simplex-dimension-jump-problem/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ma2013-dsspectral-equal-blocks",
       "kind": "collected",
       "reading": {},
@@ -3549,8 +3561,8 @@
       "id": "mccormack-zelinsky-2023-question-38",
       "kind": "collected",
       "reading": {},
-      "repository_url": "https://github.com/mathesis-papers/mccormack-zelinsky-2023-question-38",
-      "site_url": "https://papers.trureturing.org/mccormack-zelinsky-2023-question-38/",
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24579321-mccormack-and-zelinsky-s-question-38-and-a-carry-graph-for-strongly",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24579321-mccormack-and-zelinsky-s-question-38-and-a-carry-graph-for-strongly/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5041,6 +5053,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-02T03:17:39.773614926Z",
+  "generated_at": "2026-12-02T04:53:08.940522759Z",
   "schema": "mathesis.materials-index.v1"
 }
