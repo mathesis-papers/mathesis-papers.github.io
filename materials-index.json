@@ -4289,6 +4289,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "op-dos2022c3",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24796020-binary-symmetric-optimality-in-dikshtein-ordentlich-and-shamai-s-double",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24796020-binary-symmetric-optimality-in-dikshtein-ordentlich-and-shamai-s-double/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ordowski",
       "kind": "collected",
       "reading": {},
@@ -4422,6 +4434,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24405805-identity-containing-counterexamples-to-conjecture-4-9-iosue-mooney/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "przytycki-silvero-2024-four-braid-extreme-khovanov",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24796667-sharp-bounds-for-a-tabulated-counterexample-to-the-przytycki-silvero-four",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24796667-sharp-bounds-for-a-tabulated-counterexample-to-the-przytycki-silvero-four/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -5065,6 +5089,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-03T19:30:48.855841198Z",
+  "generated_at": "2026-12-03T21:38:47.800536521Z",
   "schema": "mathesis.materials-index.v1"
 }
