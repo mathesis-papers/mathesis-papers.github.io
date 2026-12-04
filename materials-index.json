@@ -868,6 +868,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "bunth-pitrik-titkos-virosztek-2025-cost-cone-monotonicity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24768015-generator-counts-for-bunth-pitrik-titkos-and-virosztek-s-cost-cone",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24768015-generator-counts-for-bunth-pitrik-titkos-and-virosztek-s-cost-cone/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "burgess-et-al-2026-bose-tripling-burning",
       "kind": "collected",
       "reading": {},
@@ -4988,6 +5000,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "viakhirev-borodin-mkrtchian-deterministic-arm",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24831251-deterministic-arms-and-stability-in-the-viakhirev-borodin-mkrtchian-winner",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24831251-deterministic-arms-and-stability-in-the-viakhirev-borodin-mkrtchian-winner/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "w-state-bsm-optimum",
       "kind": "collected",
       "reading": {},
@@ -5196,6 +5220,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-04T12:29:12.116976886Z",
+  "generated_at": "2026-12-04T14:10:25.609727446Z",
   "schema": "mathesis.materials-index.v1"
 }
