@@ -3070,6 +3070,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "larotonda-rey-problem-3-13",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24765688-a-negative-answer-to-larotonda-and-rey-s-norming-commutation-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24765688-a-negative-answer-to-larotonda-and-rey-s-norming-commutation-question/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "lee-2026-symmetric-rank-threshold-latin-square-type",
       "kind": "collected",
       "reading": {},
@@ -5101,6 +5113,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-03T23:03:05.136386988Z",
+  "generated_at": "2026-12-04T00:54:37.109552572Z",
   "schema": "mathesis.materials-index.v1"
 }
