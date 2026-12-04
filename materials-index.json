@@ -3070,6 +3070,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lee-2026-symmetric-rank-threshold-latin-square-type",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24744035-a-negative-answer-to-jon-lee-s-latin-square-type-question-for-symmetric",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24744035-a-negative-answer-to-jon-lee-s-latin-square-type-question-for-symmetric/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "li-ganesh-perfect-latin-dimension",
       "kind": "collected",
       "reading": {},
@@ -5089,6 +5101,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-03T21:38:47.800536521Z",
+  "generated_at": "2026-12-03T23:03:05.136386988Z",
   "schema": "mathesis.materials-index.v1"
 }
