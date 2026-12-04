@@ -4313,6 +4313,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "op-bce20",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24767644-counterexamples-to-the-slope-one-digraph-laplacian-spread-conjecture-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24767644-counterexamples-to-the-slope-one-digraph-laplacian-spread-conjecture-of/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "op-dos2022c3",
       "kind": "collected",
       "reading": {},
@@ -4669,18 +4681,62 @@
       "visualizations": []
     },
     {
-      "formalization_requests": [],
+      "formalization_requests": [
+        {
+          "label": "Theorem 1",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/370"
+        },
+        {
+          "label": "Corollary 4",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/371"
+        },
+        {
+          "label": "Corollary 5",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/372"
+        },
+        {
+          "label": "Corollary 6",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/373"
+        },
+        {
+          "label": "Corollary 7",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/374"
+        },
+        {
+          "label": "Corollary 8",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/375"
+        },
+        {
+          "label": "Corollary 9",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/376"
+        }
+      ],
       "id": "spin-one-rotation-boxes",
       "kind": "collected",
       "reading": {
-        "en": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/en/",
-        "zh": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/zh/"
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/zh/"
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/",
-      "slides": [],
+      "slides": [
+        {
+          "id": "overview",
+          "language": "en",
+          "notes_url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/slides/overview/spin-one-rotation-boxes-overview-en-notes.pdf",
+          "pdf_url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/slides/overview/spin-one-rotation-boxes-overview-en.pdf"
+        }
+      ],
       "version": 2,
-      "videos": [],
+      "videos": [
+        {
+          "id": "001-three-tracks-narrated_720p",
+          "mp4_url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/films/001-three-tracks/spin-one-rotation-boxes_001_720p_narrated.mp4",
+          "poster_url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/films/001-three-tracks/poster.jpg",
+          "title": "Three tracks make a rotation box",
+          "url": "https://papers.trureturing.org/10.5281-zenodo.24369130-answering-the-finite-outcome-question-of-aloy-et-al-2024-arxiv-2312-09278v2/spin-one-rotation-boxes/films/#001-three-tracks"
+        }
+      ],
       "visualizations": []
     },
     {
@@ -4892,15 +4948,42 @@
       "visualizations": []
     },
     {
-      "formalization_requests": [],
+      "formalization_requests": [
+        {
+          "label": "Corollary 3; Corollary 4; Lemma 1; Theorem 2",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/461"
+        },
+        {
+          "label": "Corollary 5; Corollary 6",
+          "url": "https://github.com/the-omega-institute/trureturing-requests/issues/462"
+        }
+      ],
       "id": "velez-cadavid-numerical-semigroup-realizability",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/",
-      "slides": [],
+      "slides": [
+        {
+          "id": "overview",
+          "language": "en",
+          "notes_url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/slides/overview/velez-cadavid-numerical-semigroup-realizability-overview-en-notes.pdf",
+          "pdf_url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/slides/overview/velez-cadavid-numerical-semigroup-realizability-overview-en.pdf"
+        }
+      ],
       "version": 2,
-      "videos": [],
+      "videos": [
+        {
+          "id": "001-mirror-pairs-narrated_720p",
+          "mp4_url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/films/001-mirror-pairs/velez-cadavid-numerical-semigroup-realizability_001_720p_narrated.mp4",
+          "poster_url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/films/001-mirror-pairs/poster.jpg",
+          "title": "The missing numbers and their mirror partners",
+          "url": "https://papers.trureturing.org/10.5281-zenodo.24404957-velez-caicedo-and-cadavid-s-numerical-semigroup-realizability-question/velez-cadavid-numerical-semigroup-realizability/films/#001-mirror-pairs"
+        }
+      ],
       "visualizations": []
     },
     {
@@ -5113,6 +5196,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-04T07:31:56.775918807Z",
+  "generated_at": "2026-12-04T12:29:12.116976886Z",
   "schema": "mathesis.materials-index.v1"
 }
