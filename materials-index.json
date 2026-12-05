@@ -1687,6 +1687,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "greathouse-a359506",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24763401-shortest-zero-xor-witnesses-for-greathouse-s-bound-refining-agchua-s-exact",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24763401-shortest-zero-xor-witnesses-for-greathouse-s-bound-refining-agchua-s-exact/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "groux-catalan-denominators",
       "kind": "collected",
       "reading": {},
@@ -2737,6 +2749,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24413789-correcting-klanderman-et-al-s-isolated-top-transfer-system-conjecture-via",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24413789-correcting-klanderman-et-al-s-isolated-top-transfer-system-conjecture-via/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "klavzar-et-al-2025-mobile-general-position-cylinders",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24860635-five-robot-reachability-on-seven-and-ten-cycle-cylinders-an-alternative-to",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24860635-five-robot-reachability-on-seven-and-ten-cycle-cylinders-an-alternative-to/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5244,6 +5268,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-05T11:14:57.439696019Z",
+  "generated_at": "2026-12-05T12:39:23.713060148Z",
   "schema": "mathesis.materials-index.v1"
 }
