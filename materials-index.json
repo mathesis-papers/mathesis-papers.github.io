@@ -1053,6 +1053,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "chervov-2026-cayleypy4-conjecture-sixteen-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24763681-counterexamples-to-chervov-et-al-s-conjecture-16-on-consecutive-cycle",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24763681-counterexamples-to-chervov-et-al-s-conjecture-16-on-consecutive-cycle/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Corollary 3; Corollary 4; Corollary 5; Corollary 6; Corollary 7; Lemma 2 and equation (1); Theorem 1",
@@ -2487,6 +2499,18 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.24404941-permuted-rotor-loops-beyond-jenzer-2026-resolving-remark-5-5-arxiv-2610/jen2610-permuted-rotor-loops/films/#001-return-order"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "jin-ning-xu-duan-2026-ferrers-rank-nine-example",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24766671-the-rank-nine-ferrers-question-of-jin-ning-xu-and-duan-two-families-at-all/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -5220,6 +5244,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-05T09:59:26.589769405Z",
+  "generated_at": "2026-12-05T11:14:57.439696019Z",
   "schema": "mathesis.materials-index.v1"
 }
