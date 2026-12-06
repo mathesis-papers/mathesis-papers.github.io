@@ -3911,7 +3911,7 @@
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24398995-proofs-of-nath-fasfous-das-shang-s-commuting-and-surface-conjectures-and-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24398995-proofs-of-nath-fasfous-das-shang-s-commuting-and-surface-conjectures-and-a/",
       "slides": [],
-      "version": 2,
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -5277,6 +5277,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-06T16:06:24.892414358Z",
+  "generated_at": "2026-12-06T18:50:33.822063217Z",
   "schema": "mathesis.materials-index.v1"
 }
