@@ -677,14 +677,11 @@
       "formalization_requests": [],
       "id": "bernath-a400645-consecutive-ratio",
       "kind": "collected",
-      "reading": {
-        "en": "https://papers.trureturing.org/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21/en/",
-        "zh": "https://papers.trureturing.org/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21/zh/"
-      },
+      "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21/",
       "slides": [],
-      "version": 2,
+      "version": 7,
       "videos": [],
       "visualizations": []
     },
@@ -5280,6 +5277,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-06T06:13:19.257159388Z",
+  "generated_at": "2026-12-06T12:47:32.312797137Z",
   "schema": "mathesis.materials-index.v1"
 }
