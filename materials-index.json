@@ -3663,11 +3663,35 @@
     },
     {
       "formalization_requests": [],
+      "id": "mccormack-zelinsky-2023-question-34",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24871199-weighted-totients-on-odd-divisor-sets-a-negative-answer-to-a-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24871199-weighted-totients-on-odd-divisor-sets-a-negative-answer-to-a-question-of/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mccormack-zelinsky-2023-question-38",
       "kind": "collected",
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24579321-mccormack-and-zelinsky-s-question-38-and-a-carry-graph-for-strongly",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24579321-mccormack-and-zelinsky-s-question-38-and-a-carry-graph-for-strongly/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mccormack-zelinsky-2023-question-44",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24872674-strong-pseudoperfection-and-the-weighted-totient-condition-on-euler-forms/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5277,6 +5301,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-06T18:50:33.822063217Z",
+  "generated_at": "2026-12-06T23:15:49.532244265Z",
   "schema": "mathesis.materials-index.v1"
 }
