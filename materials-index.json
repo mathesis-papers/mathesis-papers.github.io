@@ -5015,6 +5015,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "toth-pitrik-2026-separable-wasserstein-comparison-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25038978-two-observable-counterexamples-to-toth-and-pitrik-s-wasserstein-comparison",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25038978-two-observable-counterexamples-to-toth-and-pitrik-s-wasserstein-comparison/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "user3-2026-orthogonal-absolute-product-minimum",
       "kind": "collected",
       "reading": {
@@ -5301,6 +5313,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-10T20:29:28.648628724Z",
+  "generated_at": "2026-12-10T22:39:04.484454368Z",
   "schema": "mathesis.materials-index.v1"
 }
