@@ -5036,7 +5036,7 @@
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24582001-nonuniqueness-in-vega-coso-s-question-on-accidental-neutrality/",
       "slides": [],
-      "version": 3,
+      "version": 4,
       "videos": [],
       "visualizations": []
     },
@@ -5301,6 +5301,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-10T05:03:24.676272967Z",
+  "generated_at": "2026-12-10T07:44:13.657832105Z",
   "schema": "mathesis.materials-index.v1"
 }
