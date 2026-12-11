@@ -687,6 +687,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "bhagat-kulkarni-larsson-murali-conjecture-4-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25075550-four-action-counterexamples-to-the-tie-breaking-conjecture-of-bhagat",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25075550-four-action-counterexamples-to-the-tie-breaking-conjecture-of-bhagat/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bkm-double-root",
       "kind": "collected",
       "reading": {},
@@ -5337,6 +5349,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-11T13:21:43.955156083Z",
+  "generated_at": "2026-12-11T15:32:17.929058798Z",
   "schema": "mathesis.materials-index.v1"
 }
