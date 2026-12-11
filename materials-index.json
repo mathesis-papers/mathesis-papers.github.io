@@ -1272,6 +1272,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "coulter-do-conjectures-5-4a-5-8",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24975969-a-counterexample-to-coulter-and-do-s-commutation-conjecture-and-a-proof-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24975969-a-counterexample-to-coulter-and-do-s-commutation-conjecture-and-a-proof-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "crim-question-one-four-parts",
       "kind": "collected",
       "reading": {},
@@ -5325,6 +5337,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-11T11:05:29.313014848Z",
+  "generated_at": "2026-12-11T13:21:43.955156083Z",
   "schema": "mathesis.materials-index.v1"
 }
