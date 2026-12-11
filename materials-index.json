@@ -3187,6 +3187,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lewis-won-crossword-rook-counts",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25076748-every-natural-number-counts-rook-placements-an-answer-to-lewis-and-won",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25076748-every-natural-number-counts-rook-placements-an-answer-to-lewis-and-won/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "li-ganesh-perfect-latin-dimension",
       "kind": "collected",
       "reading": {},
@@ -5349,6 +5361,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-11T15:32:17.929058798Z",
+  "generated_at": "2026-12-11T17:49:57.761435368Z",
   "schema": "mathesis.materials-index.v1"
 }
