@@ -2166,6 +2166,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin229691",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24873301-hardin-s-recurrences-for-three-colour-strips-with-two-defects",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24873301-hardin-s-recurrences-for-three-colour-strips-with-two-defects/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin229697",
       "kind": "collected",
       "reading": {},
@@ -5361,6 +5373,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-12T02:03:00.095571405Z",
+  "generated_at": "2026-12-12T04:20:57.795223774Z",
   "schema": "mathesis.materials-index.v1"
 }
