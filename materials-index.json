@@ -681,7 +681,7 @@
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369109-bounded-error-asymptotics-for-bernath-s-conjecture-oeis-a400645-revision-21/",
       "slides": [],
-      "version": 7,
+      "version": 8,
       "videos": [],
       "visualizations": []
     },
@@ -5397,6 +5397,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-12T14:35:26.305757134Z",
+  "generated_at": "2026-12-12T16:57:06.635423182Z",
   "schema": "mathesis.materials-index.v1"
 }
