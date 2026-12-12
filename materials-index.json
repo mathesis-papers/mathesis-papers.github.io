@@ -2154,6 +2154,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin229589",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24876582-hardin-s-recurrences-for-three-colourings-with-one-defect",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24876582-hardin-s-recurrences-for-three-colourings-with-one-defect/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin229634-defective-colourings",
       "kind": "collected",
       "reading": {},
@@ -4262,6 +4274,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a252505-fourth-power-free-convolution",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24877886-karttunen-s-convolution-conjecture-for-fourth-power-free-divisors",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24877886-karttunen-s-convolution-conjecture-for-fourth-power-free-divisors/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a288476-replacement-iterate-length",
       "kind": "collected",
       "reading": {},
@@ -5373,6 +5397,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-12T04:20:57.795223774Z",
+  "generated_at": "2026-12-12T06:26:33.01768337Z",
   "schema": "mathesis.materials-index.v1"
 }
