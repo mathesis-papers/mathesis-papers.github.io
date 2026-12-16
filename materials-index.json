@@ -144,6 +144,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "abg-common-inner-product",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aks2610-twin-free-theta-separation",
       "kind": "collected",
       "reading": {},
@@ -812,6 +824,18 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.24212420-negative-answers-to-bouafia-s-open-problem-arxiv-2605-03681v1-section-4-1-p/bouafia-diversity-negative-type/films/#001-deleted-point"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "brent-ohtsuka-osborn-prodinger-even-moment-integrality",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25246849-proof-of-the-even-binomial-moment-conjecture-of-brent-ohtsuka-osborn-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25246849-proof-of-the-even-binomial-moment-conjecture-of-brent-ohtsuka-osborn-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -2350,6 +2374,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23904467-counterexamples-to-saniga-et-al-s-line-subgeometry-conjecture-and-fourfold/",
       "slides": [],
       "version": 5,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hiai-2025-problem-4-15-sharp-weighted-lin",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24764905-sharp-matrix-mean-comparisons-for-hiai-s-problem-via-sra-s-weighted",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24764905-sharp-matrix-mean-comparisons-for-hiai-s-problem-via-sra-s-weighted/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -4727,6 +4763,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "schiavo-2026-two-run-rent-or-buy",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25249746-answers-to-schiavo-s-questions-on-repeated-rent-or-buy",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25249746-answers-to-schiavo-s-questions-on-repeated-rent-or-buy/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "schnell-ketzmerick-eckardt-2018-bose-selection-cubic-refutation",
       "kind": "collected",
       "reading": {},
@@ -5397,6 +5445,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-16T19:10:14.155947192Z",
+  "generated_at": "2026-12-16T21:25:31.568332947Z",
   "schema": "mathesis.materials-index.v1"
 }
