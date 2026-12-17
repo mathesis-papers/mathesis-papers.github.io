@@ -963,6 +963,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "changshrock2005square",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1",
@@ -4751,6 +4763,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "rule-163",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25309530-finite-seeds-in-rule-163-and-conjectures-of-hofmann-barker-yurramendi-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25309530-finite-seeds-in-rule-163-and-conjectures-of-hofmann-barker-yurramendi-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "sahas2015-even-additive-complexity-morphisms",
       "kind": "collected",
       "reading": {},
@@ -5457,6 +5481,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-17T07:14:44.546789475Z",
+  "generated_at": "2026-12-17T09:25:35.412843576Z",
   "schema": "mathesis.materials-index.v1"
 }
