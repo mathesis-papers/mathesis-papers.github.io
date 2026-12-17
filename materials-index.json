@@ -3456,6 +3456,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "martinez-largest-prime-commuting",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25251809-a-sharp-negative-answer-to-martinez-s-largest-prime-question-for-commuting",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25251809-a-sharp-negative-answer-to-martinez-s-largest-prime-question-for-commuting/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mathar-2012-a081124-recurrence",
       "kind": "collected",
       "reading": {},
@@ -5445,6 +5457,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-16T21:25:31.568332947Z",
+  "generated_at": "2026-12-16T23:29:32.170741088Z",
   "schema": "mathesis.materials-index.v1"
 }
