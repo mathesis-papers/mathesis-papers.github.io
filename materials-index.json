@@ -1804,6 +1804,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "h3958-negcoef",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25311774-hanna-s-four-infinitude-conjectures-on-first-negative-coefficients",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25311774-hanna-s-four-infinitude-conjectures-on-first-negative-coefficients/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hagele-2026-refined-bmv-33-all-dimensions",
       "kind": "collected",
       "reading": {},
@@ -4751,6 +4763,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "rowen-2026-total-axial-orthogonality",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25306445-simple-axial-algebras-with-total-canonical-orthogonality-for-louis-halle",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25306445-simple-axial-algebras-with-total-canonical-orthogonality-for-louis-halle/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "rowland-sistos-barron-2025-rank-sequences",
       "kind": "collected",
       "reading": {},
@@ -5481,6 +5505,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-17T09:25:35.412843576Z",
+  "generated_at": "2026-12-17T11:50:42.95953646Z",
   "schema": "mathesis.materials-index.v1"
 }
