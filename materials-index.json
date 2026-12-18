@@ -69,7 +69,10 @@
       "formalization_requests": [],
       "id": "a374338-circle-vertices",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24483570-shannon-s-circle-vertex-conjecture-and-the-markey-pfoertner-seed-growth/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24483570-shannon-s-circle-vertex-conjecture-and-the-markey-pfoertner-seed-growth/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24483570-shannon-s-circle-vertex-conjecture-and-the-markey-pfoertner-seed-growth",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24483570-shannon-s-circle-vertex-conjecture-and-the-markey-pfoertner-seed-growth/",
       "slides": [],
@@ -134,7 +137,10 @@
       "formalization_requests": [],
       "id": "abed-nikolaeva-novikov-2026-af-density-bound",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24407265-sharp-accretive-modulus-bounds-from-hayashi-s-2001-pinching-inequality/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24407265-sharp-accretive-modulus-bounds-from-hayashi-s-2001-pinching-inequality/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24407265-sharp-accretive-modulus-bounds-from-hayashi-s-2001-pinching-inequality",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407265-sharp-accretive-modulus-bounds-from-hayashi-s-2001-pinching-inequality/",
       "slides": [],
@@ -146,9 +152,42 @@
       "formalization_requests": [],
       "id": "abg-common-inner-product",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25251268-a-negative-answer-to-the-moore-penrose-inverse-question-of-aouichaoui-bucha/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "aguilar-2019-twin-graphs",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25337387-aguilar-s-twin-graph-conjecture-and-the-small-orders/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25337387-aguilar-s-twin-graph-conjecture-and-the-small-orders/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25337387-aguilar-s-twin-graph-conjecture-and-the-small-orders",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25337387-aguilar-s-twin-graph-conjecture-and-the-small-orders/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "agyingi-gaba-2026-problem-8-3",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25321916-smyth-completeness-and-iteration-on-unbounded-spaces-agyingi-and-gaba-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25321916-smyth-completeness-and-iteration-on-unbounded-spaces-agyingi-and-gaba-s/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25321916-smyth-completeness-and-iteration-on-unbounded-spaces-agyingi-and-gaba-s",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25321916-smyth-completeness-and-iteration-on-unbounded-spaces-agyingi-and-gaba-s/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -170,7 +209,10 @@
       "formalization_requests": [],
       "id": "alekseyev-a191873",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24644815-proof-of-alekseyev-s-zero-diagonal-zarankiewicz-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24644815-proof-of-alekseyev-s-zero-diagonal-zarankiewicz-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24644815-proof-of-alekseyev-s-zero-diagonal-zarankiewicz-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24644815-proof-of-alekseyev-s-zero-diagonal-zarankiewicz-conjecture/",
       "slides": [],
@@ -182,7 +224,10 @@
       "formalization_requests": [],
       "id": "alekseyev-halving-partitions-nonregularity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026/",
       "slides": [],
@@ -194,7 +239,10 @@
       "formalization_requests": [],
       "id": "aliabadi-2605-16478v2-problem-7-6",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24407815-aliabadi-s-problems-7-4-and-7-6-two-letter-and-subgroup-extensions-of-korea/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24407815-aliabadi-s-problems-7-4-and-7-6-two-letter-and-subgroup-extensions-of-korea/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24407815-aliabadi-s-problems-7-4-and-7-6-two-letter-and-subgroup-extensions-of-korea",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407815-aliabadi-s-problems-7-4-and-7-6-two-letter-and-subgroup-extensions-of-korea/",
       "slides": [],
@@ -255,7 +303,10 @@
       "formalization_requests": [],
       "id": "alm2024-factorial-product-uniqueness",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24410080-equal-products-of-m-m-m-over-distinct-parameter-sets/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24410080-equal-products-of-m-m-m-over-distinct-parameter-sets/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24410080-equal-products-of-m-m-m-over-distinct-parameter-sets",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24410080-equal-products-of-m-m-m-over-distinct-parameter-sets/",
       "slides": [],
@@ -267,7 +318,10 @@
       "formalization_requests": [],
       "id": "alm2024-normal-extension-monotonicity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24410084-normal-extension-monotonicity-problem-5-2-of-aivazidis-loukaki-and-muller/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24410084-normal-extension-monotonicity-problem-5-2-of-aivazidis-loukaki-and-muller/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24410084-normal-extension-monotonicity-problem-5-2-of-aivazidis-loukaki-and-muller",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24410084-normal-extension-monotonicity-problem-5-2-of-aivazidis-loukaki-and-muller/",
       "slides": [],
@@ -279,7 +333,10 @@
       "formalization_requests": [],
       "id": "ambroz-kadlec-masakova-pelantova-thue-morse-prefix-costs",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix/",
       "slides": [],
@@ -289,9 +346,27 @@
     },
     {
       "formalization_requests": [],
+      "id": "ann2610i8",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25329933-proof-of-the-two-contrast-young-conjecture-of-abed-nikolaeva-and-novikov/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25329933-proof-of-the-two-contrast-young-conjecture-of-abed-nikolaeva-and-novikov/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25329933-proof-of-the-two-contrast-young-conjecture-of-abed-nikolaeva-and-novikov",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25329933-proof-of-the-two-contrast-young-conjecture-of-abed-nikolaeva-and-novikov/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "araujo-brauer-complete-mapping",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping/",
       "slides": [],
@@ -303,9 +378,27 @@
       "formalization_requests": [],
       "id": "arvind-commuting-graph-prime-sixth-order",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24413779-residue-field-extensions-of-o-brien-s-examples-for-arvind-cameron-ma/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24413779-residue-field-extensions-of-o-brien-s-examples-for-arvind-cameron-ma/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24413779-residue-field-extensions-of-o-brien-s-examples-for-arvind-cameron-ma",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24413779-residue-field-extensions-of-o-brien-s-examples-for-arvind-cameron-ma/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "aval-djenabou-mcnamara-2023-orientation-multiset",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25322911-recognition-from-one-orientation-extending-he-s-answer-to-aval-djenabou-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25322911-recognition-from-one-orientation-extending-he-s-answer-to-aval-djenabou-and/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25322911-recognition-from-one-orientation-extending-he-s-answer-to-aval-djenabou-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25322911-recognition-from-one-orientation-extending-he-s-answer-to-aval-djenabou-and/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -966,7 +1059,10 @@
       "formalization_requests": [],
       "id": "changshrock2005square",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24873967-a-proof-of-chang-and-shrock-s-eigenvalue-conjectures-for-toroidal-potts/",
       "slides": [],
@@ -1106,6 +1202,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24488108-extending-mwafise-s-cycle-example-to-answer-cheon-jung-kitaev-mojallal-s/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "chernev-chernev-extension-field-cycles",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25387960-proof-of-the-chernevs-hypothesis-on-cycles-in-structure-graphs-of-finite/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -1557,6 +1665,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24487342-counterexamples-to-ekene-e-s-accumulated-sparse-error-conjectures-and-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24487342-counterexamples-to-ekene-e-s-accumulated-sparse-error-conjectures-and-a/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "fan-kobayashi-molnar-2026-remark-4-16",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25388085-sharp-layer-bounds-for-the-threshold-conjecture-of-fan-kobayashi-and-molnar",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25388085-sharp-layer-bounds-for-the-threshold-conjecture-of-fan-kobayashi-and-molnar/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -2410,6 +2530,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24764905-sharp-matrix-mean-comparisons-for-hiai-s-problem-via-sra-s-weighted/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hirche-george-nuradha-wilde-2026-faithful-conditional-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25385604-powers-of-trace-distance-separate-complete-and-conditional-contraction/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -3331,6 +3463,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lopes-oliveira-2026-fixed-classical-target-wasserstein",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25322334-lopes-oliveira-s-transport-question-an-obstruction-and-a-criterion-for-set",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25322334-lopes-oliveira-s-transport-question-an-obstruction-and-a-criterion-for-set/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "luo-mccullough-tsikalas-pseudo-pick-quotient",
       "kind": "collected",
       "reading": {},
@@ -3890,6 +4034,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "mps-cumulant-coefficient-nonvanishing",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25318347-strongly-log-concave-counterexamples-to-mansanarez-poly-and-swan-s-cumulant",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25318347-strongly-log-concave-counterexamples-to-mansanarez-poly-and-swan-s-cumulant/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Energy-resolved cycle counts with arbitrary minimum gap",
@@ -4193,6 +4349,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24488705-an-alternative-proof-of-ianakiev-s-shortest-palindrome-conjecture-via-fici",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24488705-an-alternative-proof-of-ianakiev-s-shortest-palindrome-conjecture-via-fici/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "oeis-a102086-row-polynomial",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25314809-kurkov-s-row-identity-from-bacher-and-reutenauer-s-recurrences-and-weighted",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25314809-kurkov-s-row-identity-from-bacher-and-reutenauer-s-recurrences-and-weighted/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -4627,6 +4795,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23970199-resolving-the-all-dimension-second-family-claim-of-pal-et-al-section-v",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23970199-resolving-the-all-dimension-second-family-claim-of-pal-et-al-section-v/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "paleta-2026-problem-57-unbounded-repair-spread",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25325034-unbounded-spread-in-perfect-code-repair-costs-answering-paleta-s-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25325034-unbounded-spread-in-perfect-code-repair-costs-answering-paleta-s-question/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5207,6 +5387,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "toth-pitrik-2026-separable-decomposition-triangle",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "toth-pitrik-2026-separable-wasserstein-comparison-refutation",
       "kind": "collected",
       "reading": {},
@@ -5227,6 +5419,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23885983-resolving-user3-s-orthogonal-absolute-product-question-minimum-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23885983-resolving-user3-s-orthogonal-absolute-product-question-minimum-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "vasilyev-2026-force-divergence-question-7-7",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25325144-quantitative-extensions-of-vael-s-answer-to-vasilyev-s-force-divergence",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25325144-quantitative-extensions-of-vael-s-answer-to-vasilyev-s-force-divergence/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5505,6 +5709,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-17T11:50:42.95953646Z",
+  "generated_at": "2026-12-18T19:51:25.36792432Z",
   "schema": "mathesis.materials-index.v1"
 }
