@@ -210,6 +210,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "agyingi-gaba-2026-problem-8-6-converse",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aks2610-twin-free-theta-separation",
       "kind": "collected",
       "reading": {},
@@ -915,6 +927,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "barturen-oliveira-trevisan-2026-conjecture-7-3",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
       "kind": "collected",
       "reading": {
@@ -1238,6 +1262,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24660012-a-negative-answer-to-burgess-et-al-on-burning-under-doubling-and-tripling/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cafaro-schneeloch-2026-volume-complexity-triangle",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -2035,9 +2071,24 @@
     },
     {
       "formalization_requests": [],
-      "id": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+      "id": "estaji-problems-6-2-6-3",
       "kind": "collected",
       "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "evert-jury-mccullough-2026-max-choi-kraus-rank",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25426603-maximum-choi-kraus-rank-with-prescribed-units-extending-the-answer-of-evert/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25426603-maximum-choi-kraus-rank-with-prescribed-units-extending-the-answer-of-evert/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25426603-maximum-choi-kraus-rank-with-prescribed-units-extending-the-answer-of-evert",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25426603-maximum-choi-kraus-rank-with-prescribed-units-extending-the-answer-of-evert/",
       "slides": [],
@@ -2393,6 +2444,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415874-extending-scope-science-s-counterexample-to-conjecture-2-and-refuting/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "guyot-2024-square-root-state-complexity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -3361,7 +3424,10 @@
       "formalization_requests": [],
       "id": "ide-konno-mano-2026-hypercube-walk-limit-coincidence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25427318-coincidence-of-hypercube-walk-limits-a-criterion-for-the-open-problem-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25427318-coincidence-of-hypercube-walk-limits-a-criterion-for-the-open-problem-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427318-coincidence-of-hypercube-walk-limits-a-criterion-for-the-open-problem-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427318-coincidence-of-hypercube-walk-limits-a-criterion-for-the-open-problem-of/",
       "slides": [],
@@ -3462,7 +3528,10 @@
       "formalization_requests": [],
       "id": "kagey-2021-first-letter-expectation-conjectures-5-1-5-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25425629-a-two-block-limit-and-proofs-of-peter-kagey-s-first-letter-conjectures/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25425629-a-two-block-limit-and-proofs-of-peter-kagey-s-first-letter-conjectures/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25425629-a-two-block-limit-and-proofs-of-peter-kagey-s-first-letter-conjectures",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25425629-a-two-block-limit-and-proofs-of-peter-kagey-s-first-letter-conjectures/",
       "slides": [],
@@ -4180,6 +4249,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lee-2026-onsager-diagonalizability",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "lee-2026-symmetric-rank-threshold-latin-square-type",
       "kind": "collected",
       "reading": {
@@ -4377,7 +4458,10 @@
       "formalization_requests": [],
       "id": "ma-2026-distinct-powers-four",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25425278-answering-dingying-ma-s-distinct-powers-question-for-generator-classes-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25425278-answering-dingying-ma-s-distinct-powers-question-for-generator-classes-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25425278-answering-dingying-ma-s-distinct-powers-question-for-generator-classes-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25425278-answering-dingying-ma-s-distinct-powers-question-for-generator-classes-of/",
       "slides": [],
@@ -4660,7 +4744,10 @@
       "formalization_requests": [],
       "id": "mathar-a186335-five-term-recurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25426152-mathar-s-five-term-recurrence-conjecture-and-a-hankel-sign-correction/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25426152-mathar-s-five-term-recurrence-conjecture-and-a-hankel-sign-correction/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25426152-mathar-s-five-term-recurrence-conjecture-and-a-hankel-sign-correction",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25426152-mathar-s-five-term-recurrence-conjecture-and-a-hankel-sign-correction/",
       "slides": [],
@@ -5138,7 +5225,10 @@
       "formalization_requests": [],
       "id": "mukherjee-ray-greatest-tree",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25425645-connected-zero-forcing-on-trees-mukherjee-and-ray-s-sharp-threshold-and-an/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25425645-connected-zero-forcing-on-trees-mukherjee-and-ray-s-sharp-threshold-and-an/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25425645-connected-zero-forcing-on-trees-mukherjee-and-ray-s-sharp-threshold-and-an",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25425645-connected-zero-forcing-on-trees-mukherjee-and-ray-s-sharp-threshold-and-an/",
       "slides": [],
@@ -6086,6 +6176,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "pinzon-et-al-2026-one-joined-path-trees",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
       "kind": "collected",
       "reading": {
@@ -6199,6 +6301,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23919070-mathoverflow-516405-revision-1-the-second-adjacency-eigenvalue-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23919070-mathoverflow-516405-revision-1-the-second-adjacency-eigenvalue-of/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "rakic-2026-theorem-3-19-ring-extension",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -6679,6 +6793,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "talmage-2026-list-reversal-maximum-monotonicity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "tarabunga-frau-haug-tirrito-piroli-2025-shannon-branch-bound",
       "kind": "collected",
       "reading": {
@@ -6811,7 +6937,10 @@
       "formalization_requests": [],
       "id": "ugurlu-2026-fixed-budget-nc-transfers",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25426610-sharp-bounds-for-ugurlu-s-component-count-question-on-vertex-deletion/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25426610-sharp-bounds-for-ugurlu-s-component-count-question-on-vertex-deletion/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25426610-sharp-bounds-for-ugurlu-s-component-count-question-on-vertex-deletion",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25426610-sharp-bounds-for-ugurlu-s-component-count-question-on-vertex-deletion/",
       "slides": [],
@@ -6994,7 +7123,10 @@
       "formalization_requests": [],
       "id": "wu-a248802-conjecture-six-refutation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least/",
       "slides": [],
@@ -7224,6 +7356,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T20:09:20.670211162Z",
+  "generated_at": "2026-12-19T22:28:33.259959694Z",
   "schema": "mathesis.materials-index.v1"
 }
