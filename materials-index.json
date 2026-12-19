@@ -165,6 +165,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "adamson-a156834",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25255918-a-sharp-comparison-extending-thatnealpatel-s-proofs-of-adamson-s-prime",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25255918-a-sharp-comparison-extending-thatnealpatel-s-proofs-of-adamson-s-prime/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aguilar-2019-twin-graphs",
       "kind": "collected",
       "reading": {
@@ -230,6 +242,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24409461-halving-partition-nonregularity-and-dyadic-extensions-of-alekseyev-2026/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "alghafri-dossou-olory-2026-conjecture-51",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415863-sharp-size-bounds-and-equality-for-the-marked-set-conjecture-of-alghafri",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415863-sharp-size-bounds-and-equality-for-the-marked-set-conjecture-of-alghafri/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -750,6 +774,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "banerjee-chaudhury-2025-conjecture-1-1-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415181-exact-thresholds-for-the-schur-stability-conjecture-of-banerjee-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415181-exact-thresholds-for-the-schur-stability-conjecture-of-banerjee-and/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "banic-elezovic-2026-cyclic-dispersion-monotonicities",
       "kind": "collected",
       "reading": {
@@ -1009,6 +1045,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25246849-proof-of-the-even-binomial-moment-conjecture-of-brent-ohtsuka-osborn-and/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "brinkley-fickus-jasper-mixon-2026-suntf-problem-43",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25416171-stratified-unit-norm-tight-frames-with-prescribed-layers-answering-the",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25416171-stratified-unit-norm-tight-frames-with-prescribed-layers-answering-the/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2104,6 +2152,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "grytczuk-pawlik-pleszczynski-dihedral-shuffle-squares",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415874-extending-scope-science-s-counterexample-to-conjecture-2-and-refuting",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415874-extending-scope-science-s-counterexample-to-conjecture-2-and-refuting/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "gy26c51-affine-coefficient-log-concavity",
       "kind": "collected",
       "reading": {
@@ -2174,6 +2234,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657209-the-8-4-case-of-hagele-s-refined-bmv-lower-bound/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hak-kozerenko-2026-triameter-question-one",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415191-chains-of-split-cliques-and-their-connectivity-an-answer-to-hak-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415191-chains-of-split-cliques-and-their-connectivity-an-answer-to-hak-and/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -3639,6 +3711,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "krebs-leyva-2025-conjecture-1-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415201-block-indecomposable-counterexamples-to-krebs-leyva-conjecture-1-2/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Corrected subset weights",
@@ -4540,6 +4624,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mekera-somer-yesil-endpoint-preservation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25410165-failure-of-endpoint-preservation-in-the-mekera-somer-yesil-question-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25410165-failure-of-endpoint-preservation-in-the-mekera-somer-yesil-question-and/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -5515,6 +5611,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24576185-an-invertible-counterexample-to-peng-s-zero-dimensional-shadowing-extension",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24576185-an-invertible-counterexample-to-peng-s-zero-dimensional-shadowing-extension/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415210-when-poncini-and-rasmussen-s-zero-fugacity-degree-conjecture-holds",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415210-when-poncini-and-rasmussen-s-zero-fugacity-degree-conjecture-holds/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -6502,6 +6610,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "zhang-ying-schmid-finite-preparation-certification",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415223-a-finite-preparation-bound-for-zhang-ying-and-schmid-s-nonclassicality/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "zoroa-strong-dominance-counterexample",
       "kind": "collected",
       "reading": {
@@ -6516,6 +6636,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T09:40:06.712298982Z",
+  "generated_at": "2026-12-19T11:46:01.824565198Z",
   "schema": "mathesis.materials-index.v1"
 }
