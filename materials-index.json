@@ -2211,7 +2211,10 @@
       "formalization_requests": [],
       "id": "hanna-a174491",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s/",
       "slides": [],
@@ -6513,6 +6516,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T02:22:45.649182396Z",
+  "generated_at": "2026-12-19T04:16:34.254776736Z",
   "schema": "mathesis.materials-index.v1"
 }
