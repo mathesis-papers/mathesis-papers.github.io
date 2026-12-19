@@ -514,7 +514,10 @@
       "formalization_requests": [],
       "id": "baker-2014-quartic-operator-threshold",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator/",
       "slides": [],
@@ -1242,7 +1245,10 @@
       "formalization_requests": [],
       "id": "cheng-chen-lorentz-invariant-range",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25392954-sharp-spectral-bounds-for-cheng-and-chen-s-lorentz-invariant-range-theorem/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25392954-sharp-spectral-bounds-for-cheng-and-chen-s-lorentz-invariant-range-theorem/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25392954-sharp-spectral-bounds-for-cheng-and-chen-s-lorentz-invariant-range-theorem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25392954-sharp-spectral-bounds-for-cheng-and-chen-s-lorentz-invariant-range-theorem/",
       "slides": [],
@@ -3184,7 +3190,10 @@
       "formalization_requests": [],
       "id": "kanachova-liu-tu-pure-state-detection",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25388142-sharp-bounds-for-kanachova-liu-and-tu-s-pure-state-detection-conjecture/",
       "slides": [],
@@ -3795,7 +3804,10 @@
       "formalization_requests": [],
       "id": "lee-hhan-cho-kwon-2025-chromatic-index-tail",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25321308-the-sharp-chromatic-index-tail-scale-for-the-conjecture-of-lee-hhan-cho-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25321308-the-sharp-chromatic-index-tail-scale-for-the-conjecture-of-lee-hhan-cho-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25321308-the-sharp-chromatic-index-tail-scale-for-the-conjecture-of-lee-hhan-cho-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25321308-the-sharp-chromatic-index-tail-scale-for-the-conjecture-of-lee-hhan-cho-and/",
       "slides": [],
@@ -3867,7 +3879,10 @@
       "formalization_requests": [],
       "id": "linear-k-tree-resistance",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25312391-the-straight-linear-k-tree-resistance-conjecture-of-barrett-evans-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25312391-the-straight-linear-k-tree-resistance-conjecture-of-barrett-evans-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25312391-the-straight-linear-k-tree-resistance-conjecture-of-barrett-evans-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25312391-the-straight-linear-k-tree-resistance-conjecture-of-barrett-evans-and/",
       "slides": [],
@@ -5212,7 +5227,10 @@
       "formalization_requests": [],
       "id": "oeis-a386705-equal-binary-run-sum-recurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25398395-xausa-s-matched-run-sum-and-its-extensions/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25398395-xausa-s-matched-run-sum-and-its-extensions/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25398395-xausa-s-matched-run-sum-and-its-extensions",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25398395-xausa-s-matched-run-sum-and-its-extensions/",
       "slides": [],
@@ -6382,6 +6400,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "zelinsky-norton-conjecture-27",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds/",
+      "slides": [],
+      "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Lemma 1",
@@ -6468,6 +6498,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-18T22:19:37.251591182Z",
+  "generated_at": "2026-12-19T00:26:54.046074424Z",
   "schema": "mathesis.materials-index.v1"
 }
