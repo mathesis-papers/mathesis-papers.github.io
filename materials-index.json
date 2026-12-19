@@ -331,6 +331,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "alm2024-coprime-transversal-probability",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25422542-a-cyclic-criterion-for-the-direct-product-problem-of-aivazidis-loukaki-and/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "alm2024-factorial-product-uniqueness",
       "kind": "collected",
       "reading": {
@@ -363,7 +375,10 @@
       "formalization_requests": [],
       "id": "alsinai-ahmed-lollipop-lower-detour-number",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25419788-alsinai-and-ahmed-s-problem-on-the-lower-detour-different-distance-number/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25419788-alsinai-and-ahmed-s-problem-on-the-lower-detour-different-distance-number/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25419788-alsinai-and-ahmed-s-problem-on-the-lower-detour-different-distance-number",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25419788-alsinai-and-ahmed-s-problem-on-the-lower-detour-different-distance-number/",
       "slides": [],
@@ -393,6 +408,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24488905-a-signed-weight-extension-of-frid-s-recurrence-for-the-thue-morse-prefix/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "anderson-weippert-2024-qudit-controlled-order",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423514-anderson-and-weippert-s-conjecture-on-the-order-of-controlled-qudit-targets",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423514-anderson-and-weippert-s-conjecture-on-the-order-of-controlled-qudit-targets/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -1115,7 +1142,10 @@
       "formalization_requests": [],
       "id": "brown-mol-2018-conjecture-4-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25420736-a-gap-in-brown-and-mol-s-subtree-annulus-and-an-extension-of-the-solved/",
       "slides": [],
@@ -1533,6 +1563,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "cody-detore-2026-question-6-7-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423519-a-sharp-answer-to-cody-and-detore-s-tree-perfection-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423519-a-sharp-answer-to-cody-and-detore-s-tree-perfection-question/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "collins-sciriha-main-spectrum-double-cover",
       "kind": "collected",
       "reading": {
@@ -1763,7 +1805,10 @@
       "formalization_requests": [],
       "id": "deaett-furst-hutchens-mitchell-full-spark-minimum-rank",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25418508-full-spark-minimum-rank-for-graph-patterns-a-formula-for-deaett-furst/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25418508-full-spark-minimum-rank-for-graph-patterns-a-formula-for-deaett-furst/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25418508-full-spark-minimum-rank-for-graph-patterns-a-formula-for-deaett-furst",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25418508-full-spark-minimum-rank-for-graph-patterns-a-formula-for-deaett-furst/",
       "slides": [],
@@ -2125,7 +2170,10 @@
       "formalization_requests": [],
       "id": "froese-george-2026-path-cover-rank-question-1",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25420384-rank-valleys-and-recognition-of-path-cover-lattices-froese-and-george-s/",
       "slides": [],
@@ -3876,7 +3924,10 @@
       "formalization_requests": [],
       "id": "kozaki-kakei-2026-even-frieze-dihedral",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25418514-proof-of-kozaki-and-kakei-s-dihedral-conjecture-for-even-friezes/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25418514-proof-of-kozaki-and-kakei-s-dihedral-conjecture-for-even-friezes/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25418514-proof-of-kozaki-and-kakei-s-dihedral-conjecture-for-even-friezes",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25418514-proof-of-kozaki-and-kakei-s-dihedral-conjecture-for-even-friezes/",
       "slides": [],
@@ -4881,6 +4932,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mo515594-original-pascal-hadamard-positivity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25424449-sign-laws-for-vsp-s-pascal-minors-extending-mcilwain-s-refutation",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25424449-sign-laws-for-vsp-s-pascal-minors-extending-mcilwain-s-refutation/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mps-cumulant-coefficient-nonvanishing",
       "kind": "collected",
       "reading": {
@@ -4961,6 +5024,18 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.24210280-zero-mode-corrections-and-closed-bubble-counts-in-mukherjee-et-al-2021-sec/mukherjee-banerjee-sengupta-sen-2021-bubble-eigenstate-degeneracy/films/#001-marked-gaps"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mukherjee-ray-2026-unicyclic-connected-zero-forcing-polynomial",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25422550-mukherjee-and-ray-s-unicyclic-connected-zero-forcing-polynomial-problem",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25422550-mukherjee-and-ray-s-unicyclic-connected-zero-forcing-polynomial-problem/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -5311,7 +5386,10 @@
       "formalization_requests": [],
       "id": "oeis-a124056-positive-integer-occurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25417954-della-corte-and-sommacal-s-occurrence-question-and-arbitrary-starts-in-quet/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25417954-della-corte-and-sommacal-s-occurrence-question-and-arbitrary-starts-in-quet/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25417954-della-corte-and-sommacal-s-occurrence-question-and-arbitrary-starts-in-quet",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25417954-della-corte-and-sommacal-s-occurrence-question-and-arbitrary-starts-in-quet/",
       "slides": [],
@@ -5720,6 +5798,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "op-dm2013c13",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423971-diaconis-and-miclo-s-spectral-gap-conjecture-failure-of-unimodality-and-a/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "op-dos2022c3",
       "kind": "collected",
       "reading": {
@@ -5962,7 +6052,10 @@
       "formalization_requests": [],
       "id": "psw-three-block-permanental-inequality",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25418804-proof-of-pan-skandera-and-wang-s-three-block-permanental-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25418804-proof-of-pan-skandera-and-wang-s-three-block-permanental-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25418804-proof-of-pan-skandera-and-wang-s-three-block-permanental-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25418804-proof-of-pan-skandera-and-wang-s-three-block-permanental-conjecture/",
       "slides": [],
@@ -6181,7 +6274,10 @@
       "formalization_requests": [],
       "id": "shi-yau-zuo-t-principal-4-79",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25419792-a-sharp-finite-field-counterexample-to-the-t-principality-conjecture-of-shi/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25419792-a-sharp-finite-field-counterexample-to-the-t-principality-conjecture-of-shi/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25419792-a-sharp-finite-field-counterexample-to-the-t-principality-conjecture-of-shi",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25419792-a-sharp-finite-field-counterexample-to-the-t-principality-conjecture-of-shi/",
       "slides": [],
@@ -6432,7 +6528,10 @@
       "formalization_requests": [],
       "id": "szymik-vik-2025-power-quandle-question-3-4",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25420387-nonisomorphic-finite-groups-with-the-same-power-quandle-two-questions-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25420387-nonisomorphic-finite-groups-with-the-same-power-quandle-two-questions-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25420387-nonisomorphic-finite-groups-with-the-same-power-quandle-two-questions-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25420387-nonisomorphic-finite-groups-with-the-same-power-quandle-two-questions-of/",
       "slides": [],
@@ -6737,6 +6836,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "wqx-loopless-stability-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25424915-loopless-counterexamples-to-the-wang-qin-xia-stability-conjecture-via-the",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25424915-loopless-counterexamples-to-the-wang-qin-xia-stability-conjecture-via-the/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "wu-a227244-progressions",
       "kind": "collected",
       "reading": {
@@ -6955,8 +7066,20 @@
       "version": 3,
       "videos": [],
       "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "zs2403",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423981-sharp-stiefel-curvature-bounds-for-zimmermann-and-stoye-s-euclidean/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T16:03:51.385169347Z",
+  "generated_at": "2026-12-19T18:04:29.912854963Z",
   "schema": "mathesis.materials-index.v1"
 }
