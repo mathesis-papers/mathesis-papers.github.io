@@ -2208,6 +2208,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "hanna-a174491",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25402061-polynomial-weights-in-hanna-s-denominator-conjecture-an-extension-of-su-s/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1",
@@ -6403,7 +6415,10 @@
       "formalization_requests": [],
       "id": "zelinsky-norton-conjecture-27",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25400787-the-first-difference-asymptotic-for-zelinsky-s-norton-thresholds/",
       "slides": [],
@@ -6498,6 +6513,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T00:26:54.046074424Z",
+  "generated_at": "2026-12-19T02:22:45.649182396Z",
   "schema": "mathesis.materials-index.v1"
 }
