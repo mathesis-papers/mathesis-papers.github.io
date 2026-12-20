@@ -212,7 +212,10 @@
       "formalization_requests": [],
       "id": "agyingi-gaba-2026-problem-8-6-converse",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427923-agyingi-and-gaba-s-fixed-sublattices-need-not-be-q-admissible/",
       "slides": [],
@@ -929,7 +932,10 @@
       "formalization_requests": [],
       "id": "barturen-oliveira-trevisan-2026-conjecture-7-3",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25428823-the-last-midrange-crossing-of-a-tree-a-proof-of-the-conjecture-of-barturen/",
       "slides": [],
@@ -1007,6 +1013,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23964154-resolving-the-double-root-conjecture-in-ballot-kimberling-moses-2017",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23964154-resolving-the-double-root-conjecture-in-ballot-kimberling-moses-2017/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "bks10-product",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -1269,7 +1287,10 @@
       "formalization_requests": [],
       "id": "cafaro-schneeloch-2026-volume-complexity-triangle",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25430629-failure-of-the-triangle-inequality-for-cafaro-and-schneeloch-s-qubit-volume/",
       "slides": [],
@@ -1334,6 +1355,21 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369117-refuting-dovgoshey-rovenska-conjecture-4-2-arxiv-2610-11596v1-section-4-p/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "chakraborty-patra-2026-ideal-zero-product-conjecture-4-2",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25431470-a-counterexample-to-chakraborty-and-patra-s-field-conjecture-for-ideal-zero/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25431470-a-counterexample-to-chakraborty-and-patra-s-field-conjecture-for-ideal-zero/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25431470-a-counterexample-to-chakraborty-and-patra-s-field-conjecture-for-ideal-zero",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25431470-a-counterexample-to-chakraborty-and-patra-s-field-conjecture-for-ideal-zero/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2061,7 +2097,10 @@
       "formalization_requests": [],
       "id": "erdos-nicolas-1989-divisor-difference-sum",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427951-proof-of-the-erdos-nicolas-conjecture-on-reciprocal-divisor-gaps/",
       "slides": [],
@@ -2073,11 +2112,26 @@
       "formalization_requests": [],
       "id": "estaji-problems-6-2-6-3",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429982-a-countable-extension-of-mason-s-intersection-law-and-estaji-s-problems-on/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "evans-mammoliti-wanless-2021-cayley-subsquares",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2168,6 +2222,21 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25416441-sharp-costs-for-the-shortest-reset-prefix-question-of-fernau-and-rystsov/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ferydouni-nachtergaele-2026-open-spin-one-linear-slopes",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25432643-proof-of-ferydouni-and-nachtergaele-s-linear-slope-conjecture-for-the-open/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25432643-proof-of-ferydouni-and-nachtergaele-s-linear-slope-conjecture-for-the-open/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25432643-proof-of-ferydouni-and-nachtergaele-s-linear-slope-conjecture-for-the-open",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25432643-proof-of-ferydouni-and-nachtergaele-s-linear-slope-conjecture-for-the-open/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2451,7 +2520,10 @@
       "formalization_requests": [],
       "id": "guyot-2024-square-root-state-complexity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429642-exponential-counterexamples-to-guyot-s-square-root-state-complexity/",
       "slides": [],
@@ -2649,6 +2721,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407817-a-sharp-affine-exponent-criterion-for-hanna-s-binomial-power-integrality/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hanna-a281186-real-exponent-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -4251,7 +4335,10 @@
       "formalization_requests": [],
       "id": "lee-2026-onsager-diagonalizability",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429284-diagonalizing-lee-s-four-onsager-families-and-separating-their-eigenlines/",
       "slides": [],
@@ -5267,6 +5354,21 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "munoz-nuno-2026-p1-recurrence",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25431746-consensus-paths-and-odd-ring-fixation-in-the-open-problems-of-munoz-and-nuno/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25431746-consensus-paths-and-odd-ring-fixation-in-the-open-problems-of-munoz-and-nuno/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25431746-consensus-paths-and-odd-ring-fixation-in-the-open-problems-of-munoz-and-nuno",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25431746-consensus-paths-and-odd-ring-fixation-in-the-open-problems-of-munoz-and-nuno/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Population-preserving thermal blocks for arbitrary full-support inputs",
@@ -6146,6 +6248,21 @@
     },
     {
       "formalization_requests": [],
+      "id": "penev-stein-trujillo-negrete-even-q-kernel",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25432020-strongly-connected-counterexamples-to-the-even-radius-q-kernel-question-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25432020-strongly-connected-counterexamples-to-the-even-radius-q-kernel-question-of/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25432020-strongly-connected-counterexamples-to-the-even-radius-q-kernel-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25432020-strongly-connected-counterexamples-to-the-even-radius-q-kernel-question-of/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "peng-zero-dimensional-shadowing-extension",
       "kind": "collected",
       "reading": {
@@ -6178,7 +6295,10 @@
       "formalization_requests": [],
       "id": "pinzon-et-al-2026-one-joined-path-trees",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew/",
       "slides": [],
@@ -6310,7 +6430,10 @@
       "formalization_requests": [],
       "id": "rakic-2026-theorem-3-19-ring-extension",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25429648-where-rakic-s-transitivity-criterion-for-the-g-plus-relation-fails-over/",
       "slides": [],
@@ -6795,7 +6918,10 @@
       "formalization_requests": [],
       "id": "talmage-2026-list-reversal-maximum-monotonicity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25428831-a-sharp-threshold-for-list-reversal-extending-levinstein-s-disproof-of/",
       "slides": [],
@@ -6965,6 +7091,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "vasilev-2026-cycle-cube-interior-maximizers",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "vasilyev-2026-force-divergence-question-7-7",
       "kind": "collected",
       "reading": {
@@ -6975,6 +7113,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25325144-quantitative-extensions-of-vael-s-answer-to-vasilyev-s-force-divergence/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "vega-coso-2026-fixed-one-elasticity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7072,6 +7222,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.23884900-counterexamples-to-wang-s-conjectures-3-26-and-5-3-on-semigroup-algebras",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23884900-counterexamples-to-wang-s-conjectures-3-26-and-5-3-on-semigroup-algebras/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "wang-newton-wang-2026-second-zagreb",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -7356,6 +7518,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-19T22:28:33.259959694Z",
+  "generated_at": "2026-12-20T02:49:11.178793185Z",
   "schema": "mathesis.materials-index.v1"
 }
