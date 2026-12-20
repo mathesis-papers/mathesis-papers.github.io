@@ -167,7 +167,10 @@
       "formalization_requests": [],
       "id": "acharyya-2024-conjecture-20-pointwise-refutation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection/",
       "slides": [],
@@ -637,6 +640,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25397543-answer-to-baker-s-open-problem-on-the-quartic-integral-operator/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "bala-a119370-exponential",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -1139,7 +1154,10 @@
       "formalization_requests": [],
       "id": "booth-vraciu-2026-determinant-degree",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/",
       "slides": [],
@@ -2490,6 +2508,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24485945-gangloff-guillon-and-oprocha-s-circle-expansivity-question-extending-their/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ganguly-2026-graphical-symplectic-joins",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -3979,7 +4009,10 @@
       "formalization_requests": [],
       "id": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of/",
       "slides": [],
@@ -6341,6 +6374,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a400520-positive-square-triangular-multipliers",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a401248-first-two-dense-divisor-block-minimum",
       "kind": "collected",
       "reading": {
@@ -6400,7 +6445,10 @@
       "formalization_requests": [],
       "id": "op-cazenave2611c4",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu/",
       "slides": [],
@@ -6919,7 +6967,10 @@
       "formalization_requests": [],
       "id": "seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an/",
       "slides": [],
@@ -7245,7 +7296,10 @@
       "formalization_requests": [],
       "id": "svinin-2026-forward-gcd",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture/",
       "slides": [],
@@ -7603,7 +7657,10 @@
       "formalization_requests": [],
       "id": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two/",
       "slides": [],
@@ -7950,6 +8007,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T16:18:54.972598112Z",
+  "generated_at": "2026-12-20T19:12:34.434216558Z",
   "schema": "mathesis.materials-index.v1"
 }
