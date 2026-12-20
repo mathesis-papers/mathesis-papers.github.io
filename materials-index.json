@@ -2363,6 +2363,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "freewan-hayajneh-2024-conjecture-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "froese-george-2026-path-cover-rank-question-1",
       "kind": "collected",
       "reading": {
@@ -4194,7 +4206,10 @@
       "formalization_requests": [],
       "id": "kravitz-2026-nonhook-chromatic-schur",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending/",
       "slides": [],
@@ -4764,6 +4779,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mathar-2011-a117187-recurrence",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25440610-sharp-order-and-degree-bounds-for-mathar-s-conjectured-recurrence-on-barry",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25440610-sharp-order-and-degree-bounds-for-mathar-s-conjectured-recurrence-on-barry/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mathar-2012-a081124-recurrence",
       "kind": "collected",
       "reading": {
@@ -5139,6 +5166,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "mccormack-zelinsky-2023-question-43",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mccormack-zelinsky-2023-question-44",
       "kind": "collected",
       "reading": {
@@ -5429,6 +5468,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "nadler-2026-profile-future-count-equivalence",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25440612-counting-classes-in-nadler-s-profile-problem-by-depth-an-extension-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25440612-counting-classes-in-nadler-s-profile-problem-by-depth-an-extension-of/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Population-preserving thermal blocks for arbitrary full-support inputs",
@@ -5654,7 +5705,10 @@
       "formalization_requests": [],
       "id": "oeis-a007562-parity-leaf-child",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children/",
       "slides": [],
@@ -6373,6 +6427,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25430330-join-counts-for-trees-formed-by-one-joining-paths-extending-the-matthew/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "polishchuk-ryan-2026-characteristic-two",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25441366-a-sharp-asymptotic-for-polishchuk-and-ryan-s-characteristic-two-problem",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25441366-a-sharp-asymptotic-for-polishchuk-and-ryan-s-characteristic-two-problem/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -7381,7 +7447,10 @@
       "formalization_requests": [],
       "id": "wu-zhou-cholesky",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/",
       "slides": [],
@@ -7611,6 +7680,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T05:11:40.937407199Z",
+  "generated_at": "2026-12-20T07:54:07.678403383Z",
   "schema": "mathesis.materials-index.v1"
 }
