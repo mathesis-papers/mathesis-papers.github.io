@@ -165,6 +165,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "acharyya-2024-conjecture-20-pointwise-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25455371-acharyya-s-type-b-complement-conjecture-a-counterexample-and-a-bijection/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "adamson-a156834",
       "kind": "collected",
       "reading": {
@@ -947,7 +959,10 @@
       "formalization_requests": [],
       "id": "basic-potocnik-2026-degree-thirteen-connectivity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question/",
       "slides": [],
@@ -989,7 +1004,10 @@
       "formalization_requests": [],
       "id": "bergman-question23",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25447366-counterexamples-to-bergman-s-annihilator-inequality-extending-stanley-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25447366-counterexamples-to-bergman-s-annihilator-inequality-extending-stanley-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25447366-counterexamples-to-bergman-s-annihilator-inequality-extending-stanley-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25447366-counterexamples-to-bergman-s-annihilator-inequality-extending-stanley-s/",
       "slides": [],
@@ -1114,6 +1132,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24482904-boundary-corrections-and-a-length-three-extension-of-bona-maga-richey-s/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "booth-vraciu-2026-determinant-degree",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -3008,7 +3038,10 @@
       "formalization_requests": [],
       "id": "hardin-a206981-width-two-recurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25447373-why-hardin-s-width-three-recurrence-starts-at-height-eight-extending-the/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25447373-why-hardin-s-width-three-recurrence-starts-at-height-eight-extending-the/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25447373-why-hardin-s-width-three-recurrence-starts-at-height-eight-extending-the",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25447373-why-hardin-s-width-three-recurrence-starts-at-height-eight-extending-the/",
       "slides": [],
@@ -3020,7 +3053,10 @@
       "formalization_requests": [],
       "id": "hardin-a229635-six-column-recurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake/",
       "slides": [],
@@ -3224,7 +3260,10 @@
       "formalization_requests": [],
       "id": "hardin229604-two-monochromatic-edges",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two/",
       "slides": [],
@@ -3931,6 +3970,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24484447-extending-keshari-mayassi-prabhakar-nasser-s-unfaithfulness-theorem-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24484447-extending-keshari-mayassi-prabhakar-nasser-s-unfaithfulness-theorem-a/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "khani-valizadeh-zarei-2026-iterated-beatty-extension",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25455741-sharp-depth-bounds-and-a-negative-answer-to-the-iterated-beatty-question-of/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -6347,6 +6398,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "op-cazenave2611c4",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453927-a-sharp-coefficient-for-cazenave-s-conjecture-4-extending-the-bound-of-zhu/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "op-dm2013c13",
       "kind": "collected",
       "reading": {
@@ -7180,6 +7243,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "svinin-2026-forward-gcd",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25456636-proof-of-svinin-s-forward-gcd-conjecture/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "szymik-vik-2025-power-quandle-question-3-4",
       "kind": "collected",
       "reading": {
@@ -7875,6 +7950,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T13:45:36.463467961Z",
+  "generated_at": "2026-12-20T16:18:54.972598112Z",
   "schema": "mathesis.materials-index.v1"
 }
