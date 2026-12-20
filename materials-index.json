@@ -1022,7 +1022,10 @@
       "formalization_requests": [],
       "id": "bks10-product",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434373-the-blitvic-kammoun-steingrimsson-product-for-135289467-and-a-family-of/",
       "slides": [],
@@ -2028,6 +2031,21 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25432638-proof-of-the-dubinsky-chao-massri-taubin-conjecture-on-spanning-tree-cycle/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25432638-proof-of-the-dubinsky-chao-massri-taubin-conjecture-on-spanning-tree-cycle/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25432638-proof-of-the-dubinsky-chao-massri-taubin-conjecture-on-spanning-tree-cycle",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25432638-proof-of-the-dubinsky-chao-massri-taubin-conjecture-on-spanning-tree-cycle/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Corollary 4",
@@ -2095,6 +2113,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "eliahou-et-al-buchweitz-universal-realization",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25435878-prescribing-buchweitz-excesses-at-depth-two-and-the-realization-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25435878-prescribing-buchweitz-excesses-at-depth-two-and-the-realization-question-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "erdos-nicolas-1989-divisor-difference-sum",
       "kind": "collected",
       "reading": {
@@ -2127,7 +2157,10 @@
       "formalization_requests": [],
       "id": "evans-mammoliti-wanless-2021-cayley-subsquares",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434915-proof-of-the-cayley-subsquare-conjecture-of-evans-mammoliti-and-wanless/",
       "slides": [],
@@ -2728,7 +2761,10 @@
       "formalization_requests": [],
       "id": "hanna-a281186-real-exponent-refutation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/",
       "slides": [],
@@ -4156,6 +4192,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "kravitz-2026-nonhook-chromatic-schur",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25436753-sharp-schur-support-bounds-for-complete-multipartite-graphs-extending/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "krebs-leyva-2025-conjecture-1-2",
       "kind": "collected",
       "reading": {
@@ -5196,6 +5244,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "militaru-2026-question-2-rack-automorphism-groups",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25439089-realizing-powers-of-saki-s-counterexample-to-militaru-s-question-2-on-rack",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25439089-realizing-powers-of-saki-s-counterexample-to-militaru-s-question-2-on-rack/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mo515594-original-pascal-hadamard-positivity",
       "kind": "collected",
       "reading": {
@@ -5587,6 +5647,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25416881-the-fifth-power-exception-to-o-dorney-s-invisible-junction-conjecture/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "oeis-a007562-parity-leaf-child",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25436204-a-bijection-answering-wiseman-s-question-on-planted-trees-and-leaf-children/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -7093,7 +7165,10 @@
       "formalization_requests": [],
       "id": "vasilev-2026-cycle-cube-interior-maximizers",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434923-all-maximizers-in-vasilev-s-edge-isoperimetric-problem-for-powers-of-cycles/",
       "slides": [],
@@ -7120,7 +7195,10 @@
       "formalization_requests": [],
       "id": "vega-coso-2026-fixed-one-elasticity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25432330-infinite-elasticity-and-prescribed-lengths-for-vega-coso-s-skeletons-with/",
       "slides": [],
@@ -7231,7 +7309,10 @@
       "formalization_requests": [],
       "id": "wang-newton-wang-2026-second-zagreb",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25431478-extending-newton-s-tricyclic-theorem-to-prove-the-second-zagreb-spectral/",
       "slides": [],
@@ -7293,6 +7374,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427350-maximal-gaps-in-bhattacharjee-s-correction-of-wu-s-conjecture-6-on-least/",
       "slides": [],
       "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "wu-zhou-cholesky",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434385-a-kernel-preserving-answer-to-wu-and-zhou-s-frobenius-question-for-zero/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7518,6 +7611,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T02:49:11.178793185Z",
+  "generated_at": "2026-12-20T05:11:40.937407199Z",
   "schema": "mathesis.materials-index.v1"
 }
