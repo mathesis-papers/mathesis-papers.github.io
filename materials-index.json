@@ -945,6 +945,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "basic-potocnik-2026-degree-thirteen-connectivity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bengtsson-grassl-2025-almost-flat-sic-conjecture",
       "kind": "collected",
       "reading": {
@@ -1079,7 +1091,10 @@
       "formalization_requests": [],
       "id": "boldi-vigna-general-sweep-endpoints",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25444131-minimum-sweeps-and-the-width-endpoints-in-boldi-and-vigna-s-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25444131-minimum-sweeps-and-the-width-endpoints-in-boldi-and-vigna-s-question/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25444131-minimum-sweeps-and-the-width-endpoints-in-boldi-and-vigna-s-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25444131-minimum-sweeps-and-the-width-endpoints-in-boldi-and-vigna-s-question/",
       "slides": [],
@@ -2392,7 +2407,10 @@
       "formalization_requests": [],
       "id": "freewan-hayajneh-2024-conjecture-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25249193-sharp-exponents-in-freewan-and-hayajneh-s-norm-conjectures-for-geometric/",
       "slides": [],
@@ -2975,7 +2993,10 @@
       "formalization_requests": [],
       "id": "hanna181316",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25443272-exact-denominators-extending-li-s-criterion-for-hanna-s-q-integer/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25443272-exact-denominators-extending-li-s-criterion-for-hanna-s-q-integer/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25443272-exact-denominators-extending-li-s-criterion-for-hanna-s-q-integer",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25443272-exact-denominators-extending-li-s-criterion-for-hanna-s-q-integer/",
       "slides": [],
@@ -2992,6 +3013,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25447373-why-hardin-s-width-three-recurrence-starts-at-height-eight-extending-the/",
       "slides": [],
       "version": 5,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hardin-a229635-six-column-recurrence",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25450951-extending-the-ma-zhang-proof-of-hardin-s-strip-recurrence-to-every-mistake/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -3182,6 +3215,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24876582-hardin-s-recurrences-for-three-colourings-with-one-defect",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24876582-hardin-s-recurrences-for-three-colourings-with-one-defect/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hardin229604-two-monochromatic-edges",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25451396-sharp-orders-for-hardin-s-recurrences-for-grid-colourings-with-two/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -5222,7 +5267,10 @@
       "formalization_requests": [],
       "id": "mccormack-zelinsky-2023-question-43",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25442248-zero-density-of-strongly-pseudoperfect-numbers-resolves-mccormack-and/",
       "slides": [],
@@ -5795,7 +5843,10 @@
       "formalization_requests": [],
       "id": "oeis-a092687-root-limit",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25445170-periodic-fluctuations-in-hanna-s-sequence-extending-kapre-s-and-cydeweys/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25445170-periodic-fluctuations-in-hanna-s-sequence-extending-kapre-s-and-cydeweys/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25445170-periodic-fluctuations-in-hanna-s-sequence-extending-kapre-s-and-cydeweys",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25445170-periodic-fluctuations-in-hanna-s-sequence-extending-kapre-s-and-cydeweys/",
       "slides": [],
@@ -6613,7 +6664,10 @@
       "formalization_requests": [],
       "id": "qi-cui-xu-2026-open-problem-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25443277-prescribed-dependency-cycles-in-irreducible-biquadratic-forms-extending/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25443277-prescribed-dependency-cycles-in-irreducible-biquadratic-forms-extending/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25443277-prescribed-dependency-cycles-in-irreducible-biquadratic-forms-extending",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25443277-prescribed-dependency-cycles-in-irreducible-biquadratic-forms-extending/",
       "slides": [],
@@ -6800,6 +6854,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "seo-wada-yamazaki-2026-problem-3-11-spectral-ando-hiai",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25452703-two-exponents-in-seo-wada-and-yamazaki-s-spectral-ando-hiai-problem-an/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "shao-zhao-italian-cycle-closed-form",
       "kind": "collected",
       "reading": {
@@ -6862,7 +6928,10 @@
       "formalization_requests": [],
       "id": "sikora-2026-paint-threshold",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25444136-a-linear-bound-for-sikora-s-paint-threshold/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25444136-a-linear-bound-for-sikora-s-paint-threshold/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25444136-a-linear-bound-for-sikora-s-paint-threshold",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25444136-a-linear-bound-for-sikora-s-paint-threshold/",
       "slides": [],
@@ -7457,6 +7526,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "wang-chen-2025-schmidt-rank-two-partial-transpose-saturation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25452731-saturation-of-the-partial-transpose-rank-bound-at-schmidt-rank-two/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "wang-conjecture326",
       "kind": "collected",
       "reading": {
@@ -7576,7 +7657,10 @@
       "formalization_requests": [],
       "id": "yang-xiao-zhu-2026-qubit-hellinger",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25445569-improving-the-odd-order-hellinger-bounds-of-yang-xiao-and-zhu-in-every/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25445569-improving-the-odd-order-hellinger-bounds-of-yang-xiao-and-zhu-in-every/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25445569-improving-the-odd-order-hellinger-bounds-of-yang-xiao-and-zhu-in-every",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25445569-improving-the-odd-order-hellinger-bounds-of-yang-xiao-and-zhu-in-every/",
       "slides": [],
@@ -7791,6 +7875,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T10:45:23.004815712Z",
+  "generated_at": "2026-12-20T13:45:36.463467961Z",
   "schema": "mathesis.materials-index.v1"
 }
