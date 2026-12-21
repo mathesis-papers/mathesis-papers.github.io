@@ -242,7 +242,10 @@
       "formalization_requests": [],
       "id": "akhmet-tilessov-alpha-unpredictable-average",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering/",
       "slides": [],
@@ -1512,7 +1515,10 @@
       "formalization_requests": [],
       "id": "chardine-2026-problem-9-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative/",
       "slides": [],
@@ -2788,6 +2794,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hagele-2026-refined-bmv-104-all-dimensions",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hagele-2026-refined-bmv-33-all-dimensions",
       "kind": "collected",
       "reading": {
@@ -2811,6 +2829,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24657209-the-8-4-case-of-hagele-s-refined-bmv-lower-bound",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657209-the-8-4-case-of-hagele-s-refined-bmv-lower-bound/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "hagele-2026-refined-bmv-94-all-dimensions",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -4989,9 +5019,24 @@
     },
     {
       "formalization_requests": [],
-      "id": "marin-conjecture-8-1",
+      "id": "mao-wang-gu-li-2026-uniform-purity-certification",
       "kind": "collected",
       "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "marin-conjecture-8-1",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture/",
       "slides": [],
@@ -6246,6 +6291,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24486345-proof-of-kimberling-s-replacement-iterate-length-and-position-conjectures/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "oeis-a289923-left-limit-nonnegativity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7922,6 +7979,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "zaman-a395348",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "zelinsky-2021-conjecture-1-or-density",
       "kind": "collected",
       "reading": {
@@ -7939,7 +8008,10 @@
       "formalization_requests": [],
       "id": "zelinsky-2023-conjecture-36",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/",
       "slides": [],
@@ -8094,6 +8166,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T23:56:05.748025556Z",
+  "generated_at": "2026-12-21T02:49:43.941446682Z",
   "schema": "mathesis.materials-index.v1"
 }
