@@ -240,6 +240,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "akhmet-tilessov-alpha-unpredictable-average",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464463-joint-cesaro-limit-sets-extend-the-examples-of-markov-and-levitan-answering/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aks2610-twin-free-theta-separation",
       "kind": "collected",
       "reading": {},
@@ -466,6 +478,21 @@
     },
     {
       "formalization_requests": [],
+      "id": "anholcer-2026-problem-7-4-c5-universality",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25460994-no-universal-thirteen-turn-draft-on-the-five-cycle-a-negative-answer-to-the/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25460994-no-universal-thirteen-turn-draft-on-the-five-cycle-a-negative-answer-to-the/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25460994-no-universal-thirteen-turn-draft-on-the-five-cycle-a-negative-answer-to-the",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25460994-no-universal-thirteen-turn-draft-on-the-five-cycle-a-negative-answer-to-the/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ann2610i8",
       "kind": "collected",
       "reading": {
@@ -649,7 +676,10 @@
       "formalization_requests": [],
       "id": "bala-a119370-exponential",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457698-weighted-powers-and-a-unified-proof-of-peter-bala-s-exponential-conjectures/",
       "slides": [],
@@ -1479,6 +1509,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "chardine-2026-problem-9-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464750-a-sharp-local-bound-for-chardine-s-witness-descent-problem-an-alternative/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1",
@@ -1730,6 +1772,21 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24414701-schatten-and-rank-extensions-of-clarisse-and-wocjan-s-permutation",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24414701-schatten-and-rank-extensions-of-clarisse-and-wocjan-s-permutation/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cloitre-2026-v-toothpick-prefix",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25460997-vanishing-prefix-corrections-and-sharp-periods-for-cloitre-s-v-toothpick/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25460997-vanishing-prefix-corrections-and-sharp-periods-for-cloitre-s-v-toothpick/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25460997-vanishing-prefix-corrections-and-sharp-periods-for-cloitre-s-v-toothpick",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25460997-vanishing-prefix-corrections-and-sharp-periods-for-cloitre-s-v-toothpick/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -2515,7 +2572,10 @@
       "formalization_requests": [],
       "id": "ganguly-2026-graphical-symplectic-joins",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457704-negative-answers-to-ganguly-s-question-9-2-on-graphical-symplectic-joins/",
       "slides": [],
@@ -4929,6 +4989,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "marin-conjecture-8-1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25463731-a-rank-two-criterion-and-counterexamples-to-marin-s-single-orbit-conjecture/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "markey-five-site-growth-identity",
       "kind": "collected",
       "reading": {
@@ -6376,7 +6448,10 @@
       "formalization_requests": [],
       "id": "oeis-a400520-positive-square-triangular-multipliers",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25457044-least-square-and-triangular-multipliers-extending-johnson-s-proof-of/",
       "slides": [],
@@ -7862,6 +7937,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "zelinsky-2023-conjecture-36",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25464241-zelinsky-s-conjecture-on-the-prime-divisors-of-factorial-powers-plus-one/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "zelinsky-2026-radical-component-density",
       "kind": "collected",
       "reading": {
@@ -8007,6 +8094,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-20T19:12:34.434216558Z",
+  "generated_at": "2026-12-20T23:56:05.748025556Z",
   "schema": "mathesis.materials-index.v1"
 }
