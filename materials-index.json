@@ -496,6 +496,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "amendola-riffo-schmitz-2026-membrane-chen-chow",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "anderson-weippert-2024-qudit-controlled-order",
       "kind": "collected",
       "reading": {
@@ -1013,6 +1025,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24409049-proof-of-barker-s-tea-tiling-conjectures-oeis-a299285-a299286-formula",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24409049-proof-of-barker-s-tea-tiling-conjectures-oeis-a299285-a299286-formula/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "barrese-m-level-rook-equivalence-class",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -4854,7 +4878,10 @@
       "formalization_requests": [],
       "id": "li-zhao-li-2026-finite-circular-constant",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant/",
       "slides": [],
@@ -5001,7 +5028,10 @@
       "formalization_requests": [],
       "id": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity/",
       "slides": [],
@@ -7724,6 +7754,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "thio-2026-saturation-support-multiples",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "toth-pitrik-2026-separable-decomposition-triangle",
       "kind": "collected",
       "reading": {
@@ -8060,6 +8102,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ycz2015-psicm",
       "kind": "collected",
       "reading": {
@@ -8310,6 +8364,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-21T10:52:44.665212493Z",
+  "generated_at": "2026-12-21T13:38:20.457572775Z",
   "schema": "mathesis.materials-index.v1"
 }
