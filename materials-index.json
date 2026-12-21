@@ -257,7 +257,10 @@
       "formalization_requests": [],
       "id": "akhter-jamil-tomescu-2015-k-apex-randic",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and/",
       "slides": [],
@@ -281,7 +284,10 @@
       "formalization_requests": [],
       "id": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at/",
       "slides": [],
@@ -1039,6 +1045,21 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25451373-extremizers-for-basic-and-potocnik-s-degree-thirteen-connectivity-question/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "beaton-britt-semi-baxter-wilf-equivalence",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -2268,6 +2289,21 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/#001-steering-threshold"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "duric-jevdenic-stopar-question-24",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25474457-an-affirmative-answer-to-the-zero-divisor-compression-question-of-uric-jev/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -4816,6 +4852,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "li-zhao-li-2026-finite-circular-constant",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "linear-k-tree-resistance",
       "kind": "collected",
       "reading": {
@@ -4938,11 +4986,26 @@
       "formalization_requests": [],
       "id": "magyar-martin-consecutive-blow-up-triangle-factors",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "maity-padmanabhan-korepin-2026-removal-of-fragmentation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25476187-removing-orthogonal-fragmentation-by-on-site-similarity-an-answer-to-maity/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -6610,7 +6673,10 @@
       "formalization_requests": [],
       "id": "op-alr2606sparse",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an/",
       "slides": [],
@@ -8187,7 +8253,10 @@
       "formalization_requests": [],
       "id": "zhang-chen-li-yuan-2025-totient-question-3-1",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth/",
       "slides": [],
@@ -8241,6 +8310,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-21T05:57:19.684437103Z",
+  "generated_at": "2026-12-21T10:52:44.665212493Z",
   "schema": "mathesis.materials-index.v1"
 }
