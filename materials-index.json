@@ -255,6 +255,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "akhter-jamil-tomescu-2015-k-apex-randic",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25471212-a-sharp-correction-to-the-randic-index-conjecture-of-akhter-jamil-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aks2610-twin-free-theta-separation",
       "kind": "collected",
       "reading": {},
@@ -262,6 +274,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24212418-twin-free-families-and-arithmetic-criteria-for-alfuraidan-khan-sauras/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "albright-et-al-2023-max-edge-derivative-conjecture-2-20",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25471232-the-maximum-edge-derivative-conjecture-of-albright-et-al-and-equality-at/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2796,7 +2820,10 @@
       "formalization_requests": [],
       "id": "hagele-2026-refined-bmv-104-all-dimensions",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25467579-hagele-s-refined-bmv-lower-bound-at-10-4-with-equality-cases/",
       "slides": [],
@@ -2838,7 +2865,10 @@
       "formalization_requests": [],
       "id": "hagele-2026-refined-bmv-94-all-dimensions",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466468-hagele-s-refined-bmv-lower-bound-and-equality-at-9-4/",
       "slides": [],
@@ -4905,6 +4935,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "magyar-martin-consecutive-blow-up-triangle-factors",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25472140-a-counterexample-to-magyar-and-martin-s-conjecture-on-triangle-factors-in/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Lemma 2",
@@ -5021,7 +5063,10 @@
       "formalization_requests": [],
       "id": "mao-wang-gu-li-2026-uniform-purity-certification",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466901-a-counterexample-to-the-purity-conjecture-of-mao-wang-gu-and-li-for-uniform/",
       "slides": [],
@@ -6298,7 +6343,10 @@
       "formalization_requests": [],
       "id": "oeis-a289923-left-limit-nonnegativity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s/",
       "slides": [],
@@ -6555,6 +6603,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23927423-almost-palindromicity-of-okada-s-pre-merged-determinants/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "op-alr2606sparse",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25470563-when-24-arcs-are-sharp-in-the-aceska-lort-ripperger-sparsity-conjecture-an/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7981,7 +8041,10 @@
       "formalization_requests": [],
       "id": "zaman-a395348",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein/",
       "slides": [],
@@ -8122,6 +8185,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "zhang-chen-li-yuan-2025-totient-question-3-1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25467871-totient-quotients-with-prescribed-prime-divisors-and-the-cube-and-fifth/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "zhang-ying-schmid-finite-preparation-certification",
       "kind": "collected",
       "reading": {
@@ -8166,6 +8241,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-21T02:49:43.941446682Z",
+  "generated_at": "2026-12-21T05:57:19.684437103Z",
   "schema": "mathesis.materials-index.v1"
 }
