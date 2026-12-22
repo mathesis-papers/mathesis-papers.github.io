@@ -167,7 +167,10 @@
       "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-four-node-two-cycles",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska/",
       "slides": [],
@@ -538,6 +541,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "anderson-weippert-2024-qudit-controlled-order",
       "kind": "collected",
       "reading": {
@@ -548,6 +563,21 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423514-anderson-and-weippert-s-conjecture-on-the-order-of-controlled-qudit-targets/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "andrews-hopkins-2026-excedance-parity-positivity",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25504927-andrews-and-hopkins-s-excedance-parity-prediction-a-counterexample-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25504927-andrews-and-hopkins-s-excedance-parity-prediction-a-counterexample-and/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25504927-andrews-and-hopkins-s-excedance-parity-prediction-a-counterexample-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25504927-andrews-and-hopkins-s-excedance-parity-prediction-a-counterexample-and/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -1257,6 +1287,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "blake-noncentral-quaternion-twist",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bohac-2025-qram-count-statistic-insufficiency",
       "kind": "collected",
       "reading": {
@@ -1310,6 +1352,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "bosma-dekking-steiner-conjecture-20",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -1555,6 +1609,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "caro-degree-monotone-extremal-equality",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "castronuovo-dennunzio-margara-2026-question-5-6",
       "kind": "collected",
       "reading": {
@@ -1593,6 +1659,21 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369117-refuting-dovgoshey-rovenska-conjecture-4-2-arxiv-2610-11596v1-section-4-p",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369117-refuting-dovgoshey-rovenska-conjecture-4-2-arxiv-2610-11596v1-section-4-p/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cerbai-et-al-2026-cayley-maximum-avoidance",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a/",
       "slides": [],
       "version": 3,
       "videos": [],
@@ -2254,6 +2335,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "dfl512-even-odd-power",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "dfl514-selfconj",
       "kind": "collected",
       "reading": {
@@ -2286,7 +2379,10 @@
       "formalization_requests": [],
       "id": "ding-2026-original-indicator-mahler-order-modulus-five",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern/",
       "slides": [],
@@ -2373,6 +2469,18 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.24406591-the-f3-threshold-is-2-3-the-qse-conjecture-of-ducuara-susa-and-skrzypczyk/ducuara-susa-skrzypczyk-2024-f3-steering-ellipsoid-threshold/films/#001-steering-threshold"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "dudarov-et-al-2023-perron-diameter-normalization",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -2537,6 +2645,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25417143-the-second-fold-count-on-doubled-triangles-extending-johnson-s-uniqueness/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "fernau-rystsov-2026-intermediate-reset-thresholds",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -2826,6 +2946,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24727887-proof-of-granvik-s-real-part-conjecture-in-oeis-a292273-revision-24-formula",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24727887-proof-of-granvik-s-real-part-conjecture-in-oeis-a292273-revision-24-formula/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "gravgaard-lee-2026-conjecture-2-8",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -3973,6 +4105,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "jedina-jelinek-2026-admissible-overlap-probabilities",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Lemma 2",
@@ -4818,7 +4962,10 @@
       "formalization_requests": [],
       "id": "lee-2026-multipartite-star-decomposition",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite/",
       "slides": [],
@@ -6002,7 +6149,10 @@
       "formalization_requests": [],
       "id": "nambi-selvaraja-2026-question-3-10",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and/",
       "slides": [],
@@ -6099,6 +6249,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24398995-proofs-of-nath-fasfous-das-shang-s-commuting-and-surface-conjectures-and-a/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "nayak-strong-hyperlattice-birkhoff",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7487,6 +7649,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "snellman-positive-gap-kozlov-perron-ratio",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "sp322844-serpentine",
       "kind": "collected",
       "reading": {
@@ -8454,6 +8628,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-21T22:16:35.864565048Z",
+  "generated_at": "2026-12-22T03:34:08.482049593Z",
   "schema": "mathesis.materials-index.v1"
 }
