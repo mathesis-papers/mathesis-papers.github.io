@@ -165,6 +165,33 @@
     },
     {
       "formalization_requests": [],
+      "id": "aceska-lort-ripperger-wilcher-four-node-two-cycles",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503261-feasible-lengths-for-the-two-cycle-four-node-ornament-problem-of-aceska/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25502226-minimum-lengths-for-two-node-ornaments-answering-a-question-of-aceska-lort/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25502226-minimum-lengths-for-two-node-ornaments-answering-a-question-of-aceska-lort/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25502226-minimum-lengths-for-two-node-ornaments-answering-a-question-of-aceska-lort",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25502226-minimum-lengths-for-two-node-ornaments-answering-a-question-of-aceska-lort/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "acharyya-2024-conjecture-20-pointwise-refutation",
       "kind": "collected",
       "reading": {
@@ -498,7 +525,10 @@
       "formalization_requests": [],
       "id": "amendola-riffo-schmitz-2026-membrane-chen-chow",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/",
       "slides": [],
@@ -1034,7 +1064,10 @@
       "formalization_requests": [],
       "id": "barrese-m-level-rook-equivalence-class",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25486907-counting-all-boards-in-an-m-level-rook-class-an-answer-to-barrese-loehr/",
       "slides": [],
@@ -1082,6 +1115,21 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25476754-semi-baxter-numbers-for-14-2-3-avoiders-proofs-of-conjectures-of-baxter-and/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "benfield-lippard-2025-exception-set-oscillation",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25501166-prime-peaks-and-a-proof-of-benfield-and-lippard-s-oscillation-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25501166-prime-peaks-and-a-proof-of-benfield-and-lippard-s-oscillation-conjecture/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25501166-prime-peaks-and-a-proof-of-benfield-and-lippard-s-oscillation-conjecture",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25501166-prime-peaks-and-a-proof-of-benfield-and-lippard-s-oscillation-conjecture/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -2231,6 +2279,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24747514-the-decay-exponent-for-triangle-forcing-the-question-of-di-braccio/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ding-2026-original-indicator-mahler-order-modulus-five",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -4756,6 +4816,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "lee-2026-multipartite-star-decomposition",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25496299-the-sharp-degree-sum-for-star-decompositions-of-complete-multipartite/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "lee-2026-onsager-diagonalizability",
       "kind": "collected",
       "reading": {
@@ -5923,6 +5995,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25440612-counting-classes-in-nadler-s-profile-problem-by-depth-an-extension-of/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "nambi-selvaraja-2026-question-3-10",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25502939-delayed-failure-of-equality-of-symbolic-and-ordinary-powers-in-nambi-and/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -7756,7 +7840,10 @@
       "formalization_requests": [],
       "id": "thio-2026-saturation-support-multiples",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25484019-a-sharp-gross-wigner-support-threshold-for-thio-et-al-s-question-extending/",
       "slides": [],
@@ -8104,7 +8191,10 @@
       "formalization_requests": [],
       "id": "yaqubi-mirzavaziri-2026-designated-summands-conjecture-6-1",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25484047-power-series-criteria-extending-kumar-s-and-levinstein-s-results-on-yaqubi/",
       "slides": [],
@@ -8364,6 +8454,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-21T13:38:20.457572775Z",
+  "generated_at": "2026-12-21T22:16:35.864565048Z",
   "schema": "mathesis.materials-index.v1"
 }
