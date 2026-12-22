@@ -543,7 +543,10 @@
       "formalization_requests": [],
       "id": "anderson-et-al-2023-orientable-total-domination-conjecture-2-7",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510769-a-sharp-degree-bound-correcting-the-vertex-deletion-conjecture-of-anderson/",
       "slides": [],
@@ -1289,7 +1292,10 @@
       "formalization_requests": [],
       "id": "blake-noncentral-quaternion-twist",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/",
       "slides": [],
@@ -1361,7 +1367,10 @@
       "formalization_requests": [],
       "id": "bosma-dekking-steiner-conjecture-20",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25507045-integer-offsets-in-the-bosma-dekking-steiner-floor-conjecture-an-extension/",
       "slides": [],
@@ -1611,7 +1620,10 @@
       "formalization_requests": [],
       "id": "caro-degree-monotone-extremal-equality",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510047-counterexamples-for-the-degree-monotone-path-conjecture-of-caro-lauri-and/",
       "slides": [],
@@ -2337,7 +2349,10 @@
       "formalization_requests": [],
       "id": "dfl512-even-odd-power",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/",
       "slides": [],
@@ -2475,7 +2490,10 @@
       "formalization_requests": [],
       "id": "dudarov-et-al-2023-perron-diameter-normalization",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510775-the-sharp-constant-in-the-normalized-perron-diameter-problem-of-dudarov-et/",
       "slides": [],
@@ -2652,7 +2670,10 @@
       "formalization_requests": [],
       "id": "fernau-rystsov-2026-intermediate-reset-thresholds",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509064-extending-fernau-and-rystsov-s-interval-for-intermediate-reset-thresholds/",
       "slides": [],
@@ -2955,7 +2976,10 @@
       "formalization_requests": [],
       "id": "gravgaard-lee-2026-conjecture-2-8",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25510052-sharp-translation-bounds-and-the-simmons-weiss-criterion-for-gravgaard-and/",
       "slides": [],
@@ -4108,7 +4132,10 @@
       "formalization_requests": [],
       "id": "jedina-jelinek-2026-admissible-overlap-probabilities",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25511366-a-sharp-limit-law-for-jedina-and-jelinek-s-admissible-overlaps/",
       "slides": [],
@@ -6256,7 +6283,10 @@
       "formalization_requests": [],
       "id": "nayak-strong-hyperlattice-birkhoff",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25506128-sharp-counterexamples-to-nayak-et-al-s-birkhoff-order-conjecture/",
       "slides": [],
@@ -7651,7 +7681,10 @@
       "formalization_requests": [],
       "id": "snellman-positive-gap-kozlov-perron-ratio",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503806-snellman-s-perron-root-problem-for-kozlov-transfers-with-positive-gaps/",
       "slides": [],
@@ -8628,6 +8661,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-22T03:34:08.482049593Z",
+  "generated_at": "2026-12-22T06:47:48.660025908Z",
   "schema": "mathesis.materials-index.v1"
 }
