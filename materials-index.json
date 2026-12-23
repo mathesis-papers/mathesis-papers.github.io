@@ -272,7 +272,10 @@
       "formalization_requests": [],
       "id": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh/",
       "slides": [],
@@ -675,7 +678,10 @@
       "formalization_requests": [],
       "id": "araya-kutyniok-li-maly-singh-intrinsic-dimension",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by/",
       "slides": [],
@@ -1412,6 +1418,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25453906-exact-degrees-for-booth-and-vraciu-s-determinants-beyond-he-s-counterexample/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "borsich-chocano-2026-weak-beat-points",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25562031-an-answer-to-the-weak-beat-point-problem-of-borsich-and-chocano",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25562031-an-answer-to-the-weak-beat-point-problem-of-borsich-and-chocano/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -4628,6 +4646,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "kim-stolarsky-eventual-q-prefix-conjecture",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25523760-sharp-rounding-and-even-prefixes-extending-ma-and-zhang-s-correction-of-kim/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "kim-stolarsky-eventual-three-prefix-conjecture",
       "kind": "collected",
       "reading": {
@@ -6482,6 +6512,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "narayan-catenary-spectrum-membership",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25559994-constant-catenary-degrees-on-progressions-proving-narayan-s-spectrum",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25559994-constant-catenary-degrees-on-progressions-proving-narayan-s-spectrum/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "nath2021-commuting-cn-conjecture2",
       "kind": "collected",
       "reading": {
@@ -7613,6 +7655,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "rajchel-korzekwa-puchala-zyczkowski-2021-doubly-circulant-monoid",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25561589-counterexamples-to-the-doubly-circulant-unistochastic-monoid-conjecture-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "rakic-2026-theorem-3-19-ring-extension",
       "kind": "collected",
       "reading": {
@@ -8119,6 +8173,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "sushkov-2026-kp-multiplicativity-necessity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "svinin-2026-forward-gcd",
       "kind": "collected",
       "reading": {
@@ -8361,6 +8427,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.23885983-resolving-user3-s-orthogonal-absolute-product-question-minimum-and/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "van-berkel-bosma-2026-conjecture-9",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25561039-van-berkel-and-bosma-s-preperiod-conjecture-for-greedy-2-sumfree-sequences",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25561039-van-berkel-and-bosma-s-preperiod-conjecture-for-greedy-2-sumfree-sequences/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -8907,6 +8985,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T08:55:30.480434788Z",
+  "generated_at": "2026-12-23T11:36:08.742635281Z",
   "schema": "mathesis.materials-index.v1"
 }
