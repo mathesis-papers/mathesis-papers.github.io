@@ -182,7 +182,10 @@
       "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-square-diagonal",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/",
       "slides": [],
@@ -239,7 +242,10 @@
       "formalization_requests": [],
       "id": "agarwal-basak-dubey-ghosh-ladder-cut3-shellability",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey/",
       "slides": [],
@@ -1269,6 +1275,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "bennis-etal-2026-problem-2-9",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bergman-question15",
       "kind": "collected",
       "reading": {
@@ -1301,7 +1319,10 @@
       "formalization_requests": [],
       "id": "beri-zelinsky-2025-norton-question-five-note",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question/",
       "slides": [],
@@ -1774,6 +1795,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "carrozza-chevrier-lionni-2026-corollary-seven-converses",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "castronuovo-dennunzio-margara-2026-question-5-6",
       "kind": "collected",
       "reading": {
@@ -1851,7 +1884,10 @@
       "formalization_requests": [],
       "id": "chammam-2026-hermite-positivity-index",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite/",
       "slides": [],
@@ -2643,6 +2679,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25503758-the-minimal-2-mahler-equation-for-ding-s-modulus-five-indicator-stern/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ding-2026-original-indicator-mahler-order-modulus-nine",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -5983,7 +6031,10 @@
       "formalization_requests": [],
       "id": "mathar-a386844-twin-recurrences-dfinite",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of/",
       "slides": [],
@@ -7155,6 +7206,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407274-multiplier-classifications-resolving-sequence-machine-s-conjecture-in-oeis/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "oeis-a323111-half-total-composition-range",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -9156,6 +9219,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T17:35:11.329790283Z",
+  "generated_at": "2026-12-23T20:29:14.023804899Z",
   "schema": "mathesis.materials-index.v1"
 }
