@@ -180,6 +180,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "aceska-lort-ripperger-wilcher-square-diagonal",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25571756-extending-the-cycle-ornament-minima-of-aceska-lort-ripperger-and-wilcher/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-two-node-ornaments",
       "kind": "collected",
       "reading": {
@@ -218,6 +230,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25255918-a-sharp-comparison-extending-thatnealpatel-s-proofs-of-adamson-s-prime",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25255918-a-sharp-comparison-extending-thatnealpatel-s-proofs-of-adamson-s-prime/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "agarwal-basak-dubey-ghosh-ladder-cut3-shellability",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25545981-a-shelling-for-circular-and-mobius-ladders-at-k-3-in-agarwal-basak-dubey/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -1275,6 +1299,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "beri-zelinsky-2025-norton-question-five-note",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25569653-a-sharp-extension-of-ma-and-zhang-s-answer-to-beri-and-zelinsky-s-question/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bernath-a400645-consecutive-ratio",
       "kind": "collected",
       "reading": {
@@ -1307,7 +1343,10 @@
       "formalization_requests": [],
       "id": "bilgici-2026-question-1-quartic-theta-factorization",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25568049-quartic-cofactors-in-bilgici-s-theta-factorization-problem/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25568049-quartic-cofactors-in-bilgici-s-theta-factorization-problem/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25568049-quartic-cofactors-in-bilgici-s-theta-factorization-problem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25568049-quartic-cofactors-in-bilgici-s-theta-factorization-problem/",
       "slides": [],
@@ -1810,6 +1849,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "chammam-2026-hermite-positivity-index",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25573612-mixed-cauchy-powers-and-steutel-s-theorem-applied-to-chammam-s-hermite/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "chandran-sahoo-question-3-1",
       "kind": "collected",
       "reading": {
@@ -2013,7 +2064,10 @@
       "formalization_requests": [],
       "id": "chernev-chernev-2026-cayley-order-25",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25564170-three-cells-are-optimal-for-chernev-and-chernev-s-cayley-table-problem-at/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25564170-three-cells-are-optimal-for-chernev-and-chernev-s-cayley-table-problem-at/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25564170-three-cells-are-optimal-for-chernev-and-chernev-s-cayley-table-problem-at",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25564170-three-cells-are-optimal-for-chernev-and-chernev-s-cayley-table-problem-at/",
       "slides": [],
@@ -3135,7 +3189,10 @@
       "formalization_requests": [],
       "id": "gilman-circulant-arborescence-ratio",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25558873-a-negative-answer-to-gilman-s-question-on-arborescence-ratios/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25558873-a-negative-answer-to-gilman-s-question-on-arborescence-ratios/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25558873-a-negative-answer-to-gilman-s-question-on-arborescence-ratios",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25558873-a-negative-answer-to-gilman-s-question-on-arborescence-ratios/",
       "slides": [],
@@ -4133,7 +4190,10 @@
       "formalization_requests": [],
       "id": "hickerson-kleber-one-shift",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25568057-a-one-shift-test-extending-hickerson-and-kleber-s-criterion-for-translation/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25568057-a-one-shift-test-extending-hickerson-and-kleber-s-criterion-for-translation/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25568057-a-one-shift-test-extending-hickerson-and-kleber-s-criterion-for-translation",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25568057-a-one-shift-test-extending-hickerson-and-kleber-s-criterion-for-translation/",
       "slides": [],
@@ -5427,7 +5487,10 @@
       "formalization_requests": [],
       "id": "lin-2026-weighted-star-mixtures",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25566495-equality-in-he-s-bound-for-weighted-stars-in-lin-s-tree-mixture-problem/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25566495-equality-in-he-s-bound-for-weighted-stars-in-lin-s-tree-mixture-problem/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25566495-equality-in-he-s-bound-for-weighted-stars-in-lin-s-tree-mixture-problem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25566495-equality-in-he-s-bound-for-weighted-stars-in-lin-s-tree-mixture-problem/",
       "slides": [],
@@ -5911,6 +5974,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24407267-oeis-a386829-formula-5-revisions-11-12-2-november-2026-mathar-s-recurrence",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24407267-oeis-a386829-formula-5-revisions-11-12-2-november-2026-mathar-s-recurrence/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mathar-a386844-twin-recurrences-dfinite",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25570240-algebraic-degrees-and-an-alternative-to-the-open-math-agents-proof-of/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -6895,7 +6970,10 @@
       "formalization_requests": [],
       "id": "oeis-a129598-karttunen-least-totient-preimage",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25569100-the-first-two-solutions-of-gcd-m-m-n-in-karttunen-s-divisibility-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25569100-the-first-two-solutions-of-gcd-m-m-n-in-karttunen-s-divisibility-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25569100-the-first-two-solutions-of-gcd-m-m-n-in-karttunen-s-divisibility-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25569100-the-first-two-solutions-of-gcd-m-m-n-in-karttunen-s-divisibility-conjecture/",
       "slides": [],
@@ -9078,6 +9156,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T14:39:11.996679447Z",
+  "generated_at": "2026-12-23T17:35:11.329790283Z",
   "schema": "mathesis.materials-index.v1"
 }
