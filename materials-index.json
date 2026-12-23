@@ -618,7 +618,10 @@
       "formalization_requests": [],
       "id": "ann-item-six",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25529691-sharp-spectral-geometric-mean-bounds-for-the-problem-of-abed-nikolaeva-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25529691-sharp-spectral-geometric-mean-bounds-for-the-problem-of-abed-nikolaeva-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25529691-sharp-spectral-geometric-mean-bounds-for-the-problem-of-abed-nikolaeva-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25529691-sharp-spectral-geometric-mean-bounds-for-the-problem-of-abed-nikolaeva-and/",
       "slides": [],
@@ -2039,9 +2042,27 @@
       "formalization_requests": [],
       "id": "clarke-davis-higashitani-2026-remark-44",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25534030-cover-symmetries-and-an-alternative-to-schubr-s-bijection-for-clarke-davis/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25534030-cover-symmetries-and-an-alternative-to-schubr-s-bijection-for-clarke-davis/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25534030-cover-symmetries-and-an-alternative-to-schubr-s-bijection-for-clarke-davis",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25534030-cover-symmetries-and-an-alternative-to-schubr-s-bijection-for-clarke-davis/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "clifton-harris-khaqan-backgammon-motzkin",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25523685-minimal-motzkin-sums-for-the-clifton-harris-khaqan-backgammon-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25523685-minimal-motzkin-sums-for-the-clifton-harris-khaqan-backgammon-question/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25523685-minimal-motzkin-sums-for-the-clifton-harris-khaqan-backgammon-question",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25523685-minimal-motzkin-sums-for-the-clifton-harris-khaqan-backgammon-question/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -2160,7 +2181,10 @@
       "formalization_requests": [],
       "id": "cooper-du-2025-reflected-steiner-h-eigenvalue-positivity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25540235-two-negative-reflected-steiner-h-eigenvalues-on-stars-extend-kang-s-answer/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25540235-two-negative-reflected-steiner-h-eigenvalues-on-stars-extend-kang-s-answer/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25540235-two-negative-reflected-steiner-h-eigenvalues-on-stars-extend-kang-s-answer",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25540235-two-negative-reflected-steiner-h-eigenvalues-on-stars-extend-kang-s-answer/",
       "slides": [],
@@ -2460,7 +2484,10 @@
       "formalization_requests": [],
       "id": "ding-2026-original-indicator-mahler-order-modulus-eight",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25534793-mahler-orders-21-and-20-for-ding-s-modulus-eight-indicator-stern-series/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25534793-mahler-orders-21-and-20-for-ding-s-modulus-eight-indicator-stern-series/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25534793-mahler-orders-21-and-20-for-ding-s-modulus-eight-indicator-stern-series",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25534793-mahler-orders-21-and-20-for-ding-s-modulus-eight-indicator-stern-series/",
       "slides": [],
@@ -4483,7 +4510,10 @@
       "formalization_requests": [],
       "id": "kazemi-2026-well-totally-dominated-hypercubes",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25536544-consecutive-sizes-and-kazemi-s-question-on-well-totally-dominated-cubes-an/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25536544-consecutive-sizes-and-kazemi-s-question-on-well-totally-dominated-cubes-an/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25536544-consecutive-sizes-and-kazemi-s-question-on-well-totally-dominated-cubes-an",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25536544-consecutive-sizes-and-kazemi-s-question-on-well-totally-dominated-cubes-an/",
       "slides": [],
@@ -5079,7 +5109,10 @@
       "formalization_requests": [],
       "id": "lean4human-53aeabca04060aed8341b5e6c2580b012472435f6d4f5eba6bd7ae13b3646ea0",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25522057-prescribing-the-maximal-clear-ideals-of-a-domain/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25522057-prescribing-the-maximal-clear-ideals-of-a-domain/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25522057-prescribing-the-maximal-clear-ideals-of-a-domain",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25522057-prescribing-the-maximal-clear-ideals-of-a-domain/",
       "slides": [],
@@ -6014,7 +6047,10 @@
       "formalization_requests": [],
       "id": "mcculloch-lee-2026-monolithic-order-proportions",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25523201-element-orders-in-transitive-wreath-products-and-mcculloch-and-lee-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25523201-element-orders-in-transitive-wreath-products-and-mcculloch-and-lee-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25523201-element-orders-in-transitive-wreath-products-and-mcculloch-and-lee-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25523201-element-orders-in-transitive-wreath-products-and-mcculloch-and-lee-s/",
       "slides": [],
@@ -7256,6 +7292,21 @@
     },
     {
       "formalization_requests": [],
+      "id": "pain-modular-ackermann-conjecture-2-5",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25523228-distributions-and-cycles-extending-he-s-solution-of-pain-s-modular/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25523228-distributions-and-cycles-extending-he-s-solution-of-pain-s-modular/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25523228-distributions-and-cycles-extending-he-s-solution-of-pain-s-modular",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25523228-distributions-and-cycles-extending-he-s-solution-of-pain-s-modular/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "pal-toth-bene-vertesi-2021-second-family-all-dimensions",
       "kind": "collected",
       "reading": {
@@ -7675,7 +7726,10 @@
       "formalization_requests": [],
       "id": "sedlak-reitzner-chiribella-ziman-2016-maximal-tester-orthogonality",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25536556-a-fidelity-bound-resolving-the-tester-orthogonality-problem-of-sedlak/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25536556-a-fidelity-bound-resolving-the-tester-orthogonality-problem-of-sedlak/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25536556-a-fidelity-bound-resolving-the-tester-orthogonality-problem-of-sedlak",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25536556-a-fidelity-bound-resolving-the-tester-orthogonality-problem-of-sedlak/",
       "slides": [],
@@ -8817,6 +8871,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-22T19:25:13.235969527Z",
+  "generated_at": "2026-12-23T03:16:41.576265323Z",
   "schema": "mathesis.materials-index.v1"
 }
