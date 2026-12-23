@@ -270,6 +270,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "akbari-elahimanesh-miraftab-nontransitive-adjacency-factors",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25555490-non-transitive-factors-of-least-order-for-the-problem-of-akbari-elahimanesh/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "akhmet-tilessov-alpha-unpredictable-average",
       "kind": "collected",
       "reading": {
@@ -654,6 +666,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24369099-rank-ideal-consequences-of-dong-s-solution-to-the-brauer-complete-mapping/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "araya-kutyniok-li-maly-singh-intrinsic-dimension",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25554610-a-width-and-depth-law-for-the-deep-linear-intrinsic-dimension-predicted-by/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -1748,6 +1772,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25431470-a-counterexample-to-chakraborty-and-patra-s-field-conjecture-for-ideal-zero/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "chandran-sahoo-question-3-1",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25556086-a-negative-answer-to-chandran-and-sahoo-s-cubicity-question-for-zero",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25556086-a-negative-answer-to-chandran-and-sahoo-s-cubicity-question-for-zero/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -8871,6 +8907,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T06:02:05.052931765Z",
+  "generated_at": "2026-12-23T08:55:30.480434788Z",
   "schema": "mathesis.materials-index.v1"
 }
