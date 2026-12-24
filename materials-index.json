@@ -1260,6 +1260,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "beatty-stilck-franca-2024-eq62-trace-ground",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25605905-when-is-the-beatty-stilck-franca-bound-sharp-for-trace-distance",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25605905-when-is-the-beatty-stilck-franca-bound-sharp-for-trace-distance/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "benfield-lippard-2025-exception-set-oscillation",
       "kind": "collected",
       "reading": {
@@ -2250,6 +2262,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "cicerone-2026-kneser-plus-six-mutual",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25613098-sharp-stability-for-cicerone-s-mutual-visibility-problem-on-k-k-6-2",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25613098-sharp-stability-for-cicerone-s-mutual-visibility-problem-on-k-k-6-2/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
       "kind": "collected",
       "reading": {
@@ -2739,7 +2763,10 @@
       "formalization_requests": [],
       "id": "deside-kala-cerf-2026-ppt-third-moment",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf/",
       "slides": [],
@@ -3536,6 +3563,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415874-extending-scope-science-s-counterexample-to-conjecture-2-and-refuting/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "guo-zhang-2025-question-2-laplacian-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25610181-the-sharp-maximum-in-guo-and-zhang-s-question-on-the-unnormalized-laplacian",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25610181-the-sharp-maximum-in-guo-and-zhang-s-question-on-the-unnormalized-laplacian/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -4514,7 +4553,10 @@
       "formalization_requests": [],
       "id": "hooshmand-2026-problem-2-14a",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor/",
       "slides": [],
@@ -4704,6 +4746,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25427318-coincidence-of-hypercube-walk-limits-a-criterion-for-the-open-problem-of/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "jalan-2026-pinwheel-covering-conjecture-8-1-four-periods",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25610207-sharp-density-bounds-after-compression-and-an-alternative-proof-of-aftd-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25610207-sharp-density-bounds-after-compression-and-an-alternative-proof-of-aftd-and/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -5173,7 +5227,10 @@
       "formalization_requests": [],
       "id": "kmv-q38-representation-automorphism",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras/",
       "slides": [],
@@ -5850,7 +5907,10 @@
       "formalization_requests": [],
       "id": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order/",
       "slides": [],
@@ -6959,7 +7019,10 @@
       "formalization_requests": [],
       "id": "nadler-2026-bounded-jump-finite-state",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs/",
       "slides": [],
@@ -8684,6 +8747,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "six-adjacency-join-excess",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25614620-sharp-thresholds-for-six-adjacency-join-excess-extending-wang-s-answer-to",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25614620-sharp-thresholds-for-six-adjacency-join-excess-extending-wang-s-answer-to/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "slbd2026",
       "kind": "collected",
       "reading": {
@@ -9714,7 +9789,10 @@
       "formalization_requests": [],
       "id": "zhou-strong-reverse-degree-six",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/",
       "slides": [],
@@ -9753,6 +9831,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-24T18:39:59.23774174Z",
+  "generated_at": "2026-12-24T21:50:59.277968777Z",
   "schema": "mathesis.materials-index.v1"
 }
