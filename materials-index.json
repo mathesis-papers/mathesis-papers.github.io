@@ -2207,7 +2207,10 @@
       "formalization_requests": [],
       "id": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested/",
       "slides": [],
@@ -2287,6 +2290,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25423519-a-sharp-answer-to-cody-and-detore-s-tree-perfection-question/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cody-detore-2026-question-66",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25586216-two-subcolors-characterize-3-2-perfect-graphs-an-answer-to-cody-and-detore",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25586216-two-subcolors-characterize-3-2-perfect-graphs-an-answer-to-cody-and-detore/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -2718,7 +2733,10 @@
       "formalization_requests": [],
       "id": "ding-2026-original-indicator-mahler-order-modulus-nine",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series/",
       "slides": [],
@@ -2730,7 +2748,10 @@
       "formalization_requests": [],
       "id": "ding-2026-original-indicator-mahler-order-modulus-seven",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series/",
       "slides": [],
@@ -3223,6 +3244,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "genevois2505q94",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25585561-a-negative-answer-to-genevois-s-question-on-parabolic-intersections-in",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25585561-a-negative-answer-to-genevois-s-question-on-parabolic-intersections-in/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1",
@@ -3384,7 +3417,10 @@
       "formalization_requests": [],
       "id": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering/",
       "slides": [],
@@ -4780,7 +4816,10 @@
       "formalization_requests": [],
       "id": "kawabe-2026-zero-cyclic-equalization",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem/",
       "slides": [],
@@ -5444,6 +5483,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25522283-a-sharp-97-vertex-bound-for-independence-polynomials-of-degree-four/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "least-order-additive-four-joins",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551924-the-least-order-in-khan-hayat-and-haidar-s-question-on-the-additive-four",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551924-the-least-order-in-khan-hayat-and-haidar-s-question-on-the-additive-four/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -6494,7 +6545,10 @@
       "formalization_requests": [],
       "id": "mitrovic-reversing-listings",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test/",
       "slides": [],
@@ -6506,7 +6560,10 @@
       "formalization_requests": [],
       "id": "mizukai-2026-negami-open-comparison",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami/",
       "slides": [],
@@ -7898,6 +7955,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "prov249938",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25585270-exact-periods-of-even-indexed-fubini-numbers-for-all-moduli-extending",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25585270-exact-periods-of-even-indexed-fubini-numbers-for-all-moduli-extending/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "przytycki-silvero-2024-four-braid-extreme-khovanov",
       "kind": "collected",
       "reading": {
@@ -8013,6 +8082,30 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24647404-strict-log-concavity-for-rather-s-three-prime-zero-divisor-problem-and/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "reznick-2008-dyadic-stern-divisibility",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25584110-a-tree-bijection-extending-liu-s-solution-of-reznick-s-stern-divisibility",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25584110-a-tree-bijection-extending-liu-s-solution-of-reznick-s-stern-divisibility/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "rossi-2026-el-labeling",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551933-proof-of-rossi-s-el-labelling-conjecture-for-the-permutohedron",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551933-proof-of-rossi-s-el-labelling-conjecture-for-the-permutohedron/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -9312,6 +9405,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T23:39:43.13832606Z",
+  "generated_at": "2026-12-24T02:38:16.691285015Z",
   "schema": "mathesis.materials-index.v1"
 }
