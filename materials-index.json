@@ -1487,7 +1487,10 @@
       "formalization_requests": [],
       "id": "bolduc-jennings-2026-low-diagonal-classical-coloring",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary/",
       "slides": [],
@@ -1902,7 +1905,10 @@
       "formalization_requests": [],
       "id": "chafai-dadoun-youssef-sample-covariance-log-energy",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai/",
       "slides": [],
@@ -2727,6 +2733,18 @@
           "url": "https://papers.trureturing.org/10.5281-zenodo.23884884-refuting-the-trace-distance-case-of-axiom-t4-of-denis-lacaille-martin-and/denis-lacaille-martin-serrano-ensastiga-2026-anticoherence-trace-distance/films/#001-symmetry-and-distance"
         }
       ],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "deside-kala-cerf-2026-ppt-third-moment",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25606336-detecting-ppt-entanglement-at-third-order-in-the-deside-kala-cerf/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
       "visualizations": []
     },
     {
@@ -4494,6 +4512,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hooshmand-2026-problem-2-14a",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25594245-a-negative-answer-to-hooshmand-s-problem-2-14-a-on-the-right-subfactor/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hossain-2026-two-squares-quantum-value",
       "kind": "collected",
       "reading": {
@@ -5136,6 +5166,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25417654-nil-versus-nilpotent-evolution-algebras-in-arbitrary-dimension-extending/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "kmv-q38-representation-automorphism",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25607977-faithful-representations-and-automorphisms-of-perfect-evolution-algebras/",
+      "slides": [],
+      "version": 4,
       "videos": [],
       "visualizations": []
     },
@@ -5799,6 +5841,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25474475-solution-of-li-zhao-and-li-s-finite-circular-von-neumann-jordan-constant/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "lin-2026-interval-edge-coloring-clique-free-six-all-orders",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25609355-lin-s-interval-edge-coloring-problem-for-k7-free-graphs-at-every-order/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -6903,6 +6957,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "nadler-2026-bounded-jump-finite-state",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25609384-counting-hamiltonian-paths-avoiding-finite-pattern-lists-on-ordered-graphs/",
+      "slides": [],
+      "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "nadler-2026-profile-future-count-equivalence",
       "kind": "collected",
       "reading": {
@@ -7561,7 +7627,10 @@
       "formalization_requests": [],
       "id": "oeis-a358587-unordered-rooted-trees",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to/",
       "slides": [],
@@ -8437,7 +8506,10 @@
       "formalization_requests": [],
       "id": "schreyer-paulin-trutschnig-c2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme/",
       "slides": [],
@@ -9640,6 +9712,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "zhou-strong-reverse-degree-six",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25604731-proof-of-zhou-s-conjecture-on-strong-triangle-star-moves/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "zoroa-strong-dominance-counterexample",
       "kind": "collected",
       "reading": {
@@ -9669,6 +9753,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-24T15:28:16.691254846Z",
+  "generated_at": "2026-12-24T18:39:59.23774174Z",
   "schema": "mathesis.materials-index.v1"
 }
