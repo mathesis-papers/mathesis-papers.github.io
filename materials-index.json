@@ -1485,6 +1485,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "bolduc-jennings-2026-low-diagonal-classical-coloring",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25601882-classical-optima-in-bolduc-and-jennings-s-coloring-game-beyond-the-binary/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bonamagarichey-2026-extremal-frequency",
       "kind": "collected",
       "reading": {
@@ -1881,6 +1893,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25506102-cayley-multiplicities-refine-the-counts-of-he-and-schubr-and-recover-a/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "chafai-dadoun-youssef-sample-covariance-log-energy",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai/",
       "slides": [],
       "version": 3,
       "videos": [],
@@ -7535,6 +7559,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "oeis-a358587-unordered-rooted-trees",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25604699-counting-unordered-rooted-trees-by-internal-vertices-off-a-longest-root-to/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "oeis-a358588-ordered-rooted-trees",
       "kind": "collected",
       "reading": {
@@ -8394,6 +8430,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24211822-a-cubic-counterexample-at-schnell-ketzmerick-eckardt-2018-sec-v-p-11-eq-55/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "schreyer-paulin-trutschnig-c2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25600982-counterexamples-to-schreyer-paulin-and-trutschnig-s-upper-bound-for-extreme/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -9621,6 +9669,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-24T12:07:01.198005373Z",
+  "generated_at": "2026-12-24T15:28:16.691254846Z",
   "schema": "mathesis.materials-index.v1"
 }
