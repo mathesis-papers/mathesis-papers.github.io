@@ -1277,7 +1277,10 @@
       "formalization_requests": [],
       "id": "bennis-etal-2026-problem-2-9",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25578113-sums-of-two-s-invertible-elements-and-the-additive-closure-problem-of/",
       "slides": [],
@@ -1797,7 +1800,10 @@
       "formalization_requests": [],
       "id": "carrozza-chevrier-lionni-2026-corollary-seven-converses",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25579411-negative-answers-to-the-entanglement-converse-questions-of-carrozza/",
       "slides": [],
@@ -2199,6 +2205,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "ciolan-2021-cyclotomic-exponents-infinite-zeros",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582368-counterexamples-to-the-infinite-zero-criterion-for-cyclotomicity-suggested/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "clarisse-wocjan-2005-permutation-criteria-classification",
       "kind": "collected",
       "reading": {
@@ -2472,6 +2490,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "dabrowski-et-al-2024-open-problem-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582933-an-unbounded-gap-for-independent-feedback-vertex-sets-in-claw-free-graphs",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582933-an-unbounded-gap-for-independent-feedback-vertex-sets-in-claw-free-graphs/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "dabrowski-poulain-ragoucy-2026-switched-ssep-reachability",
       "kind": "collected",
       "reading": {
@@ -2691,6 +2721,18 @@
       "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25550967-mahler-orders-22-and-21-for-ding-s-modulus-nine-indicator-stern-series/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ding-2026-original-indicator-mahler-order-modulus-seven",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551416-mahler-orders-16-and-15-for-ding-s-modulus-seven-indicator-stern-series/",
       "slides": [],
       "version": 1,
       "videos": [],
@@ -3335,6 +3377,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25415874-extending-scope-science-s-counterexample-to-conjecture-2-and-refuting/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "gupta-ferguson-2026-sharp-distinct-odd-semiprime-labelings",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -4719,6 +4773,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24645461-fixed-ratio-stability-after-principia-s-counterexample-to-karp-s-conjecture/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "kawabe-2026-zero-cyclic-equalization",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582650-the-exact-maximum-in-kawabe-s-zero-cyclic-equalization-problem/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -6426,6 +6492,30 @@
     },
     {
       "formalization_requests": [],
+      "id": "mitrovic-reversing-listings",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25551419-a-counterexample-to-mitrovic-s-conjecture-on-reversing-listings-and-a-test/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mizukai-2026-negami-open-comparison",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25582372-recovering-the-cycle-matroid-without-gradings-and-solving-mizukai-s-negami/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "mo515594-original-pascal-hadamard-positivity",
       "kind": "collected",
       "reading": {
@@ -7213,7 +7303,10 @@
       "formalization_requests": [],
       "id": "oeis-a323111-half-total-composition-range",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25574829-sharp-stabilization-of-composition-ranges-extending-ibarz-s-and-siebert-s/",
       "slides": [],
@@ -9219,6 +9312,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-23T20:29:14.023804899Z",
+  "generated_at": "2026-12-23T23:39:43.13832606Z",
   "schema": "mathesis.materials-index.v1"
 }
