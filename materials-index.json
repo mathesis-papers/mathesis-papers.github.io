@@ -167,7 +167,10 @@
       "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-five-node-six-or-more",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25627282-minimum-cycle-lengths-for-five-node-ornaments-answering-question-1-10-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25627282-minimum-cycle-lengths-for-five-node-ornaments-answering-question-1-10-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25627282-minimum-cycle-lengths-for-five-node-ornaments-answering-question-1-10-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25627282-minimum-cycle-lengths-for-five-node-ornaments-answering-question-1-10-of/",
       "slides": [],
@@ -2459,7 +2462,10 @@
       "formalization_requests": [],
       "id": "cicerone-2026-kneser-post-subcubic-mutual",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25628967-fault-tolerant-mutual-visibility-in-k-n-2-for-n-100-and-3n-2-k-10-2n-4/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25628967-fault-tolerant-mutual-visibility-in-k-n-2-for-n-100-and-3n-2-k-10-2n-4/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25628967-fault-tolerant-mutual-visibility-in-k-n-2-for-n-100-and-3n-2-k-10-2n-4",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25628967-fault-tolerant-mutual-visibility-in-k-n-2-for-n-100-and-3n-2-k-10-2n-4/",
       "slides": [],
@@ -10260,6 +10266,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-25T13:09:26.17048718Z",
+  "generated_at": "2026-12-25T16:02:22.819993406Z",
   "schema": "mathesis.materials-index.v1"
 }
