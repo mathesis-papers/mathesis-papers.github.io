@@ -182,7 +182,10 @@
       "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-scaled-site-counts",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616995-three-internal-arcs-per-node-in-unshifted-ornaments-a-partial-answer-to/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616995-three-internal-arcs-per-node-in-unshifted-ornaments-a-partial-answer-to/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616995-three-internal-arcs-per-node-in-unshifted-ornaments-a-partial-answer-to",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616995-three-internal-arcs-per-node-in-unshifted-ornaments-a-partial-answer-to/",
       "slides": [],
@@ -254,7 +257,10 @@
       "formalization_requests": [],
       "id": "adjacency-tables-for-graph-splices",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25615227-explicit-adjacency-tables-for-graph-splices-answering-a-question-of-khan/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25615227-explicit-adjacency-tables-for-graph-splices-answering-a-question-of-khan/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25615227-explicit-adjacency-tables-for-graph-splices-answering-a-question-of-khan",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25615227-explicit-adjacency-tables-for-graph-splices-answering-a-question-of-khan/",
       "slides": [],
@@ -456,6 +462,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "alghafri-dossou-olory-2026-unicyclic-cut-minima",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aliabadi-2605-16478v2-problem-7-6",
       "kind": "collected",
       "reading": {
@@ -595,6 +613,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "alvarez-et-al-2026-cyclic-snap-rate-monotonicity",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "ambroz-kadlec-masakova-pelantova-thue-morse-prefix-costs",
       "kind": "collected",
       "reading": {
@@ -642,11 +672,26 @@
       "formalization_requests": [],
       "id": "amiri-arrazola-hidden-matching-cloning",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25615769-proof-of-amiri-and-arrazola-s-hidden-matching-cloning-conjecture/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25615769-proof-of-amiri-and-arrazola-s-hidden-matching-cloning-conjecture/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25615769-proof-of-amiri-and-arrazola-s-hidden-matching-cloning-conjecture",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25615769-proof-of-amiri-and-arrazola-s-hidden-matching-cloning-conjecture/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -804,11 +849,26 @@
       "formalization_requests": [],
       "id": "avd-total-coloring-odd-complete-products",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617484-solving-kamat-and-kola-s-avd-total-coloring-problem-for-direct-products-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617484-solving-kamat-and-kola-s-avd-total-coloring-problem-for-direct-products-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617484-solving-kamat-and-kola-s-avd-total-coloring-problem-for-direct-products-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617484-solving-kamat-and-kola-s-avd-total-coloring-problem-for-direct-products-of/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "ayyer-singla-2019-stationary-denominator-factorization",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -1737,6 +1797,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "brown-cameron-2020-irrational-imaginary-independence-root",
       "kind": "collected",
       "reading": {
@@ -1839,6 +1911,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24660012-a-negative-answer-to-burgess-et-al-on-burning-under-doubling-and-tripling",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24660012-a-negative-answer-to-burgess-et-al-on-burning-under-doubling-and-tripling/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "byrne-sherwood-wilmarth-clean-handshake-conjecture-2",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of/",
       "slides": [],
       "version": 3,
       "videos": [],
@@ -2313,6 +2397,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "cicerone-2026-kneser-plus-four-mutual",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "cicerone-2026-kneser-plus-six-mutual",
       "kind": "collected",
       "reading": {
@@ -2588,7 +2684,10 @@
       "formalization_requests": [],
       "id": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25615773-prescribing-coordinates-in-five-dimensional-evolution-envelopes-of-three/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25615773-prescribing-coordinates-in-five-dimensional-evolution-envelopes-of-three/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25615773-prescribing-coordinates-in-five-dimensional-evolution-envelopes-of-three",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25615773-prescribing-coordinates-in-five-dimensional-evolution-envelopes-of-three/",
       "slides": [],
@@ -2645,7 +2744,10 @@
       "formalization_requests": [],
       "id": "crupi-ficarra-2025-question-5-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25615466-counting-large-blocking-sets-in-crupi-and-ficarra-s-question-by-extending-a/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25615466-counting-large-blocking-sets-in-crupi-and-ficarra-s-question-by-extending-a/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25615466-counting-large-blocking-sets-in-crupi-and-ficarra-s-question-by-extending-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25615466-counting-large-blocking-sets-in-crupi-and-ficarra-s-question-by-extending-a/",
       "slides": [],
@@ -2989,6 +3091,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "dual-whitney-umel",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "dubinsky-chao-massri-taubin-spanning-cycle-intersection",
       "kind": "collected",
       "reading": {
@@ -3087,7 +3201,10 @@
       "formalization_requests": [],
       "id": "ehrhart-suffix-swap",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616998-mixed-differences-extend-the-theorem-of-marosi-and-gpt-on-the-ehrhart/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616998-mixed-differences-extend-the-theorem-of-marosi-and-gpt-on-the-ehrhart/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616998-mixed-differences-extend-the-theorem-of-marosi-and-gpt-on-the-ehrhart",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616998-mixed-differences-extend-the-theorem-of-marosi-and-gpt-on-the-ehrhart/",
       "slides": [],
@@ -3487,7 +3604,10 @@
       "formalization_requests": [],
       "id": "ge-li-tang-zhou-ddvv-gaussian-quotient",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617487-a-sharp-covariance-bound-for-the-gaussian-ddvv-quotient-an-answer-to-the/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617487-a-sharp-covariance-bound-for-the-gaussian-ddvv-quotient-an-answer-to-the/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617487-a-sharp-covariance-bound-for-the-gaussian-ddvv-quotient-an-answer-to-the",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617487-a-sharp-covariance-bound-for-the-gaussian-ddvv-quotient-an-answer-to-the/",
       "slides": [],
@@ -3695,6 +3815,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25581676-sharp-cyclic-labelings-at-products-of-two-distinct-odd-primes-answering/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -4856,6 +4988,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "jalan-2026-pinwheel-covering-conjecture-8-1-four-periods",
       "kind": "collected",
       "reading": {
@@ -5191,7 +5335,10 @@
       "formalization_requests": [],
       "id": "khaefi-seiedali-twisted-image-subgroup-criterion",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616555-a-normalizer-form-of-the-fischer-clifford-count-for-khaefi-and-seiedali-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616555-a-normalizer-form-of-the-fischer-clifford-count-for-khaefi-and-seiedali-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616555-a-normalizer-form-of-the-fischer-clifford-count-for-khaefi-and-seiedali-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616555-a-normalizer-form-of-the-fischer-clifford-count-for-khaefi-and-seiedali-s/",
       "slides": [],
@@ -5772,7 +5919,10 @@
       "formalization_requests": [],
       "id": "lao-2026-transversal-uniform-minor-question-7-0-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616084-contraction-sets-for-uniform-minors-and-lao-s-question-on-u2-4/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616084-contraction-sets-for-uniform-minors-and-lao-s-question-on-u2-4/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616084-contraction-sets-for-uniform-minors-and-lao-s-question-on-u2-4",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616084-contraction-sets-for-uniform-minors-and-lao-s-question-on-u2-4/",
       "slides": [],
@@ -6099,7 +6249,10 @@
       "formalization_requests": [],
       "id": "loczi-ketcheson-2026-periodic-dispersion-coefficient",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617246-sharp-bounds-for-the-second-dispersion-coefficient-and-a-proof-of-loczi-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617246-sharp-bounds-for-the-second-dispersion-coefficient-and-a-proof-of-loczi-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617246-sharp-bounds-for-the-second-dispersion-coefficient-and-a-proof-of-loczi-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617246-sharp-bounds-for-the-second-dispersion-coefficient-and-a-proof-of-loczi-and/",
       "slides": [],
@@ -6126,7 +6279,10 @@
       "formalization_requests": [],
       "id": "luczak-polcyn-reiher-conjecture-5-3",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616803-van-diest-s-graph-is-the-unique-smallest-witness-to-the-d3-versus-d4/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616803-van-diest-s-graph-is-the-unique-smallest-witness-to-the-d3-versus-d4/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616803-van-diest-s-graph-is-the-unique-smallest-witness-to-the-d3-versus-d4",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616803-van-diest-s-graph-is-the-unique-smallest-witness-to-the-d3-versus-d4/",
       "slides": [],
@@ -6302,6 +6458,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "mane-2026-negative-index-fibonacci-strict-amplitude",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -8638,7 +8806,10 @@
       "formalization_requests": [],
       "id": "sagan-sundaram-remainder-one-shellability",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616808-permutation-orders-extending-he-s-shelling-of-sagan-and-sundaram-s-ordered/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616808-permutation-orders-extending-he-s-shelling-of-sagan-and-sundaram-s-ordered/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616808-permutation-orders-extending-he-s-shelling-of-sagan-and-sundaram-s-ordered",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616808-permutation-orders-extending-he-s-shelling-of-sagan-and-sundaram-s-ordered/",
       "slides": [],
@@ -8977,7 +9148,10 @@
       "formalization_requests": [],
       "id": "smarandache-skew-sphere-locus",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616565-optimal-starting-points-for-the-skew-line-locus-in-smarandache-s-two-sphere/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616565-optimal-starting-points-for-the-skew-line-locus-in-smarandache-s-two-sphere/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616565-optimal-starting-points-for-the-skew-line-locus-in-smarandache-s-two-sphere",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616565-optimal-starting-points-for-the-skew-line-locus-in-smarandache-s-two-sphere/",
       "slides": [],
@@ -9144,6 +9318,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24578022-the-minimum-rectangular-size-in-su-and-hu-s-negative-association-problem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24578022-the-minimum-rectangular-size-in-su-and-hu-s-negative-association-problem/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "suil-o-2026-nonregular-distance-spectrum",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -10014,6 +10200,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-25T00:52:50.74636151Z",
+  "generated_at": "2026-12-25T04:23:23.126752438Z",
   "schema": "mathesis.materials-index.v1"
 }
