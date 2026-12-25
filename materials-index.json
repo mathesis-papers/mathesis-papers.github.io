@@ -464,7 +464,10 @@
       "formalization_requests": [],
       "id": "alghafri-dossou-olory-2026-unicyclic-cut-minima",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617243-all-ties-in-dossou-olory-s-unicyclic-problem-4-1-as-listed-by-alghafri-and/",
       "slides": [],
@@ -615,7 +618,10 @@
       "formalization_requests": [],
       "id": "alvarez-et-al-2026-cyclic-snap-rate-monotonicity",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25616064-proof-of-the-cyclic-snap-rate-conjecture-of-alvarez-et-al/",
       "slides": [],
@@ -687,7 +693,10 @@
       "formalization_requests": [],
       "id": "anders-foster-greenwood-garcia-krawzik-2025-wild-number-greedy-gap",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618028-unbounded-greedy-error-for-wild-numbers-in-highly-connected-bipartite/",
       "slides": [],
@@ -864,7 +873,10 @@
       "formalization_requests": [],
       "id": "ayyer-singla-2019-stationary-denominator-factorization",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617800-exact-multiplicities-in-ayyer-and-singla-s-stationary-denominator-problem/",
       "slides": [],
@@ -1799,7 +1811,10 @@
       "formalization_requests": [],
       "id": "brouwer-joe-noble-noble-2024-triangular-lattice-question-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618297-three-forced-monochromatic-triangles-in-the-nine-row-problem-of-brouwer-joe/",
       "slides": [],
@@ -1920,7 +1935,10 @@
       "formalization_requests": [],
       "id": "byrne-sherwood-wilmarth-clean-handshake-conjecture-2",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25617804-a-pairing-formula-for-glove-numbers-and-the-clean-handshake-conjecture-of/",
       "slides": [],
@@ -2399,7 +2417,10 @@
       "formalization_requests": [],
       "id": "cicerone-2026-kneser-plus-four-mutual",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k/",
       "slides": [],
@@ -3093,7 +3114,10 @@
       "formalization_requests": [],
       "id": "dual-whitney-umel",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25613134-total-nonnegativity-for-duals-of-umel-shellable-posets-an-answer-to-the/",
       "slides": [],
@@ -3822,7 +3846,10 @@
       "formalization_requests": [],
       "id": "gurvich-krnc-milanic-vyalyi-2026-leaf-root-edge-deletion",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618300-counterexamples-to-gurvich-krnc-milanic-and-vyalyi-s-leaf-root-edge/",
       "slides": [],
@@ -4990,7 +5017,10 @@
       "formalization_requests": [],
       "id": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618541-sharp-seed-bounds-for-he-s-counterexample-to-the-ceiling-conjecture-of/",
       "slides": [],
@@ -6467,7 +6497,10 @@
       "formalization_requests": [],
       "id": "mane-2026-negative-index-fibonacci-strict-amplitude",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618543-a-uniform-gap-in-mane-s-strict-amplitude-conjecture-for-negative-index/",
       "slides": [],
@@ -9327,7 +9360,10 @@
       "formalization_requests": [],
       "id": "suil-o-2026-nonregular-distance-spectrum",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/",
       "slides": [],
@@ -10200,6 +10236,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-25T04:23:23.126752438Z",
+  "generated_at": "2026-12-25T07:32:47.20766141Z",
   "schema": "mathesis.materials-index.v1"
 }
