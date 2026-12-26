@@ -1637,7 +1637,10 @@
       "formalization_requests": [],
       "id": "blattner-quadratic-cubic-continuants",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants/",
       "slides": [],
@@ -2557,6 +2560,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25628967-fault-tolerant-mutual-visibility-in-k-n-2-for-n-100-and-3n-2-k-10-2n-4/",
       "slides": [],
       "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cicerone-2026-kneser-post-subcubic-outer",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -3896,6 +3911,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24763401-shortest-zero-xor-witnesses-for-greathouse-s-bound-refining-agchua-s-exact/",
       "slides": [],
       "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "greenfield-greenfield-conjecture-one-refutation",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum/",
+      "slides": [],
+      "version": 1,
       "videos": [],
       "visualizations": []
     },
@@ -10413,6 +10440,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T15:57:38.660189555Z",
+  "generated_at": "2026-12-26T19:53:34.150638322Z",
   "schema": "mathesis.materials-index.v1"
 }
