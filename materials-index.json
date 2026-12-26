@@ -1809,6 +1809,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "bozoki-csato-temesi-2026-ranking-profile",
       "kind": "collected",
       "reading": {
@@ -6557,14 +6569,11 @@
       "formalization_requests": [],
       "id": "mandal-neetu-dicyclic-question-63-refutation",
       "kind": "collected",
-      "reading": {
-        "en": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/en/",
-        "zh": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/zh/"
-      },
+      "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/",
       "slides": [],
-      "version": 2,
+      "version": 5,
       "videos": [],
       "visualizations": []
     },
@@ -10341,6 +10350,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T05:46:07.389489129Z",
+  "generated_at": "2026-12-26T09:44:48.146951582Z",
   "schema": "mathesis.materials-index.v1"
 }
