@@ -180,6 +180,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "aceska-lort-ripperger-wilcher-five-node-three-cycles",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-four-node-two-cycles",
       "kind": "collected",
       "reading": {
@@ -1811,7 +1823,10 @@
       "formalization_requests": [],
       "id": "boyer-kuenzel-lyle-pellico-2025-well-hued-first-gap",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25651551-answering-boyer-kuenzel-lyle-and-pellico-s-existence-question-for-connected/",
       "slides": [],
@@ -6274,6 +6289,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "li-li-luo-full-projective-character-spectrum",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "li-poon-sze-2011-p2-realignment-gap",
       "kind": "collected",
       "reading": {
@@ -6569,7 +6596,10 @@
       "formalization_requests": [],
       "id": "mandal-neetu-dicyclic-question-63-refutation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24657450-the-first-odd-count-in-mandal-and-neetu-s-dicyclic-subset-parity-question/",
       "slides": [],
@@ -9968,6 +9998,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "wesley-2025-four-term-fibonacci-gap",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "wiseman-a344611",
       "kind": "collected",
       "reading": {},
@@ -10350,6 +10392,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T09:44:48.146951582Z",
+  "generated_at": "2026-12-26T13:03:56.700090634Z",
   "schema": "mathesis.materials-index.v1"
 }
