@@ -182,7 +182,10 @@
       "formalization_requests": [],
       "id": "aceska-lort-ripperger-wilcher-five-node-three-cycles",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25654182-minimum-length-for-three-cycles-at-five-nodes-in-question-1-10-of-aceska/",
       "slides": [],
@@ -1627,6 +1630,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25509060-sharp-array-bounds-extending-kumar-s-proof-of-blake-s-quaternion-twist/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "blattner-quadratic-cubic-continuants",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25656582-a-proof-of-blattner-s-conjecture-on-quadratic-and-cubic-path-continuants/",
+      "slides": [],
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -6291,7 +6306,10 @@
       "formalization_requests": [],
       "id": "li-li-luo-full-projective-character-spectrum",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25656214-recognizing-extremal-systems-in-li-li-and-luo-s-problem-5-1-on-full/",
       "slides": [],
@@ -10000,7 +10018,10 @@
       "formalization_requests": [],
       "id": "wesley-2025-four-term-fibonacci-gap",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25655668-rotation-colorings-for-the-four-term-assertion-of-wesley-s-conjecture-1-on/",
       "slides": [],
@@ -10392,6 +10413,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T13:03:56.700090634Z",
+  "generated_at": "2026-12-26T15:57:38.660189555Z",
   "schema": "mathesis.materials-index.v1"
 }
