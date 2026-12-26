@@ -648,7 +648,10 @@
       "formalization_requests": [],
       "id": "alvir-2015-conjecture-11",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25637234-equal-order-counterexamples-to-alvir-s-conjecture-11-on-zero-divisor-graphs/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25637234-equal-order-counterexamples-to-alvir-s-conjecture-11-on-zero-divisor-graphs/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25637234-equal-order-counterexamples-to-alvir-s-conjecture-11-on-zero-divisor-graphs",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25637234-equal-order-counterexamples-to-alvir-s-conjecture-11-on-zero-divisor-graphs/",
       "slides": [],
@@ -1793,7 +1796,10 @@
       "formalization_requests": [],
       "id": "bourneuf-et-al-2026-comparability-clique-queries",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25634673-near-linear-clique-queries-in-comparability-graphs-answering-a-question-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25634673-near-linear-clique-queries-in-comparability-graphs-answering-a-question-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25634673-near-linear-clique-queries-in-comparability-graphs-answering-a-question-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25634673-near-linear-clique-queries-in-comparability-graphs-answering-a-question-of/",
       "slides": [],
@@ -2199,7 +2205,10 @@
       "formalization_requests": [],
       "id": "chatterjee-sharma-tiwari-2025-quartic",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25636069-root-spans-in-church-s-table-and-a-negative-answer-to-the-quartic-question/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25636069-root-spans-in-church-s-table-and-a-negative-answer-to-the-quartic-question/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25636069-root-spans-in-church-s-table-and-a-negative-answer-to-the-quartic-question",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25636069-root-spans-in-church-s-table-and-a-negative-answer-to-the-quartic-question/",
       "slides": [],
@@ -8830,7 +8839,10 @@
       "formalization_requests": [],
       "id": "razafimahatratra-2026-question-42-zero-eigenvalue",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25635373-counting-size-one-jordan-blocks-at-zero-to-extend-the-sniper-ai-agent-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25635373-counting-size-one-jordan-blocks-at-zero-to-extend-the-sniper-ai-agent-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25635373-counting-size-one-jordan-blocks-at-zero-to-extend-the-sniper-ai-agent-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25635373-counting-size-one-jordan-blocks-at-zero-to-extend-the-sniper-ai-agent-s/",
       "slides": [],
@@ -8992,7 +9004,10 @@
       "formalization_requests": [],
       "id": "schmidt-sign-smoothing",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25635376-counterexamples-to-schmidt-s-sign-smoothing-conjecture-1-99-and-a-sharp/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25635376-counterexamples-to-schmidt-s-sign-smoothing-conjecture-1-99-and-a-sharp/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25635376-counterexamples-to-schmidt-s-sign-smoothing-conjecture-1-99-and-a-sharp",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25635376-counterexamples-to-schmidt-s-sign-smoothing-conjecture-1-99-and-a-sharp/",
       "slides": [],
@@ -10326,6 +10341,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-25T19:16:47.957401292Z",
+  "generated_at": "2026-12-25T22:44:52.772345881Z",
   "schema": "mathesis.materials-index.v1"
 }
