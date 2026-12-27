@@ -8687,6 +8687,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "perkovic-placke-2026-remark-2-11",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "pineda-etal-2026-question-9-1-weighted-spinal-fiedler",
       "kind": "collected",
       "reading": {
@@ -10446,6 +10458,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T23:06:52.72593761Z",
+  "generated_at": "2026-12-27T01:58:51.154936074Z",
   "schema": "mathesis.materials-index.v1"
 }
