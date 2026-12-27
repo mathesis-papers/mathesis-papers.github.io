@@ -8689,7 +8689,10 @@
       "formalization_requests": [],
       "id": "perkovic-placke-2026-remark-2-11",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25670267-exponential-bit-growth-in-fractal-excitations-a-proof-of-perkovic-and/",
       "slides": [],
@@ -10458,6 +10461,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-27T01:58:51.154936074Z",
+  "generated_at": "2026-12-27T04:54:00.611891502Z",
   "schema": "mathesis.materials-index.v1"
 }
