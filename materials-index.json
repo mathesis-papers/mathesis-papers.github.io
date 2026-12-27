@@ -2567,7 +2567,10 @@
       "formalization_requests": [],
       "id": "cicerone-2026-kneser-post-subcubic-outer",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25654215-maximum-k-fault-tolerant-outer-mutual-visibility-sets-in-k-n-2-for-n-61-and/",
       "slides": [],
@@ -3918,7 +3921,10 @@
       "formalization_requests": [],
       "id": "greenfield-greenfield-conjecture-one-refutation",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25664656-counterexamples-to-greenfield-and-greenfield-s-conjecture-1-on-prime-sum/",
       "slides": [],
@@ -10440,6 +10446,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-26T19:53:34.150638322Z",
+  "generated_at": "2026-12-26T23:06:52.72593761Z",
   "schema": "mathesis.materials-index.v1"
 }
