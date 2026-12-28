@@ -646,6 +646,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "altizio-2025-strong-geometric-sum-disk-bound",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25699714-proof-of-the-geometric-sum-conjecture-in-altizio-s-remark-3-2",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25699714-proof-of-the-geometric-sum-conjecture-in-altizio-s-remark-3-2/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "alvarez-et-al-2026-cyclic-snap-rate-monotonicity",
       "kind": "collected",
       "reading": {
@@ -10461,6 +10473,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-27T21:08:45.110745607Z",
+  "generated_at": "2026-12-28T00:31:24.957128136Z",
   "schema": "mathesis.materials-index.v1"
 }
