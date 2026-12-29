@@ -5167,14 +5167,11 @@
       "formalization_requests": [],
       "id": "human-in-the-loop-automated-research",
       "kind": "collected",
-      "reading": {
-        "en": "https://papers.trureturing.org/10.5281-zenodo.24626945-human-in-the-loop-automated-research-verification-centered-scientific/en/",
-        "zh": "https://papers.trureturing.org/10.5281-zenodo.24626945-human-in-the-loop-automated-research-verification-centered-scientific/zh/"
-      },
+      "reading": {},
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24626945-human-in-the-loop-automated-research-verification-centered-scientific",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24626945-human-in-the-loop-automated-research-verification-centered-scientific/",
       "slides": [],
-      "version": 1,
+      "version": 2,
       "videos": [],
       "visualizations": []
     },
@@ -10506,6 +10503,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-29T08:10:27.875064276Z",
+  "generated_at": "2026-12-29T14:54:44.380307152Z",
   "schema": "mathesis.materials-index.v1"
 }
