@@ -1412,7 +1412,10 @@
       "formalization_requests": [],
       "id": "barry-2026-sprugnoli-a080100-row-sums",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a/",
       "slides": [],
@@ -2579,7 +2582,10 @@
       "formalization_requests": [],
       "id": "cicerone-2026-kneser-interval-mutual",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n/",
       "slides": [],
@@ -10554,6 +10560,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-31T11:49:06.158967227Z",
+  "generated_at": "2026-12-31T15:02:35.489652817Z",
   "schema": "mathesis.materials-index.v1"
 }
