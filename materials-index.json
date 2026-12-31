@@ -8764,7 +8764,10 @@
       "formalization_requests": [],
       "id": "perassi-duet-713501167-countable-countermodel",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167/",
       "slides": [],
@@ -9433,7 +9436,10 @@
       "formalization_requests": [],
       "id": "skoric-truncated-binomial-mean",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair/",
       "slides": [],
@@ -10560,6 +10566,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-31T15:02:35.489652817Z",
+  "generated_at": "2026-12-31T18:02:26.330119377Z",
   "schema": "mathesis.materials-index.v1"
 }
