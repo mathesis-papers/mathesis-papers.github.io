@@ -1410,6 +1410,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "barry-2026-sprugnoli-a080100-row-sums",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25829723-first-differences-in-odd-entry-counts-and-barry-s-a080100-conjecture-for-a/",
+      "slides": [],
+      "version": 3,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "barturen-oliveira-trevisan-2026-conjecture-7-3",
       "kind": "collected",
       "reading": {
@@ -2560,6 +2572,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25700298-order-one-in-the-mittag-leffler-parameter-problem-of-chorge-dixit-and-kumar/",
       "slides": [],
       "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "cicerone-2026-kneser-interval-mutual",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25734584-extremal-and-near-extremal-sets-for-fault-tolerant-mutual-visibility-in-k-n/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -8732,6 +8756,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "perassi-duet-713501167-countable-countermodel",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25820010-a-tree-proof-of-the-two-non-implications-for-duet-pair-713501167/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "perkovic-placke-2026-remark-2-11",
       "kind": "collected",
       "reading": {
@@ -9384,6 +9420,18 @@
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25614620-sharp-thresholds-for-six-adjacency-join-excess-extending-wang-s-answer-to/",
       "slides": [],
       "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "skoric-truncated-binomial-mean",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25832181-a-deletion-proof-of-skoric-s-binomial-conjecture-and-the-sudheesh-nair/",
+      "slides": [],
+      "version": 3,
       "videos": [],
       "visualizations": []
     },
@@ -10506,6 +10554,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2026-12-31T09:12:40.289598041Z",
+  "generated_at": "2026-12-31T11:49:06.158967227Z",
   "schema": "mathesis.materials-index.v1"
 }
