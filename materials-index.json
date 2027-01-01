@@ -2188,6 +2188,21 @@
     },
     {
       "formalization_requests": [],
+      "id": "cc2025",
+      "kind": "collected",
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25850978-proof-of-the-nonsingularity-conjecture-of-costa-and-catarino-for/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25850978-proof-of-the-nonsingularity-conjecture-of-costa-and-catarino-for/zh/"
+      },
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25850978-proof-of-the-nonsingularity-conjecture-of-costa-and-catarino-for",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25850978-proof-of-the-nonsingularity-conjecture-of-costa-and-catarino-for/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "central-edges",
       "kind": "collected",
       "reading": {
@@ -3731,6 +3746,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "flores-peltola-2018-jones-wenzl-generation-refutation",
       "kind": "collected",
       "reading": {
@@ -4062,6 +4089,18 @@
       },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24411278-catalan-formula-corrections-and-short-proofs-of-groux-s-and-staunton-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24411278-catalan-formula-corrections-and-short-proofs-of-groux-s-and-staunton-s/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
+      "id": "grover-four-eigenvalue-transfer",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of/",
       "slides": [],
       "version": 2,
       "videos": [],
@@ -4854,6 +4893,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "hardin229698",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row/",
+      "slides": [],
+      "version": 4,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "hardin233152-five-column-sum-exclusion",
       "kind": "collected",
       "reading": {
@@ -5242,7 +5293,10 @@
       "formalization_requests": [],
       "id": "huczynska-klawuhn-paterson-2025-open-problem-3",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25850458-extending-faber-s-line-count-to-huczynska-klawuhn-and-paterson-s-mean-non/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25850458-extending-faber-s-line-count-to-huczynska-klawuhn-and-paterson-s-mean-non/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25850458-extending-faber-s-line-count-to-huczynska-klawuhn-and-paterson-s-mean-non",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25850458-extending-faber-s-line-count-to-huczynska-klawuhn-and-paterson-s-mean-non/",
       "slides": [],
@@ -5602,7 +5656,10 @@
       "formalization_requests": [],
       "id": "karpenkov-schulze-2026-ceva-cross-ratios",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25853847-cross-ratios-for-the-ceva-coefficient-an-answer-to-karpenkov-and-schulze/",
       "slides": [],
@@ -5674,7 +5731,10 @@
       "formalization_requests": [],
       "id": "khamseh-safareh-2026-problem-9-2-linear-excess",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25853181-sharp-blow-up-thresholds-for-balanced-double-stars-in-khamseh-and-safareh-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25853181-sharp-blow-up-thresholds-for-balanced-double-stars-in-khamseh-and-safareh-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25853181-sharp-blow-up-thresholds-for-balanced-double-stars-in-khamseh-and-safareh-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25853181-sharp-blow-up-thresholds-for-balanced-double-stars-in-khamseh-and-safareh-s/",
       "slides": [],
@@ -5785,7 +5845,10 @@
       "formalization_requests": [],
       "id": "kishore-2026-subcubic-zero-forcing-minimum",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25850471-order-35-and-the-sharp-log-concavity-bound-in-kishore-s-problem-on-zero/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25850471-order-35-and-the-sharp-log-concavity-bound-in-kishore-s-problem-on-zero/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25850471-order-35-and-the-sharp-log-concavity-bound-in-kishore-s-problem-on-zero",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25850471-order-35-and-the-sharp-log-concavity-bound-in-kishore-s-problem-on-zero/",
       "slides": [],
@@ -6055,7 +6118,10 @@
       "formalization_requests": [],
       "id": "korsky-2026-taylor-cancellation-conjecture-5-1",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25849771-attaining-the-shift-bound-of-principia-math-in-progress-in-samuel-korsky-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25849771-attaining-the-shift-bound-of-principia-math-in-progress-in-samuel-korsky-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25849771-attaining-the-shift-bound-of-principia-math-in-progress-in-samuel-korsky-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25849771-attaining-the-shift-bound-of-principia-math-in-progress-in-samuel-korsky-s/",
       "slides": [],
@@ -6564,7 +6630,10 @@
       "formalization_requests": [],
       "id": "liber-cyclic-progression-gcd",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25853187-a-divisor-test-for-cyclic-progressions-after-google-deepmind-s-gemini-4/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25853187-a-divisor-test-for-cyclic-progressions-after-google-deepmind-s-gemini-4/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25853187-a-divisor-test-for-cyclic-progressions-after-google-deepmind-s-gemini-4",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25853187-a-divisor-test-for-cyclic-progressions-after-google-deepmind-s-gemini-4/",
       "slides": [],
@@ -6989,7 +7058,10 @@
       "formalization_requests": [],
       "id": "mathar-2011-a165433-recurrence",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25854492-a-sharper-asymptotic-for-benaoum-s-h-fibonacci-numbers-in-mathar-s/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25854492-a-sharper-asymptotic-for-benaoum-s-h-fibonacci-numbers-in-mathar-s/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25854492-a-sharper-asymptotic-for-benaoum-s-h-fibonacci-numbers-in-mathar-s",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25854492-a-sharper-asymptotic-for-benaoum-s-h-fibonacci-numbers-in-mathar-s/",
       "slides": [],
@@ -7466,7 +7538,10 @@
       "formalization_requests": [],
       "id": "mehat-2026-problem-92-orthogonality-products",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.24637126-distinct-products-of-orthogonality-factors-in-mehat-s-euler-magic-matrix/",
       "slides": [],
@@ -8905,7 +8980,10 @@
       "formalization_requests": [],
       "id": "perassi-parsimagma-packed-tables-census",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25822540-packed-arithmetic-re-encoding-of-the-parsimagma-finite-magma-tables/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25822540-packed-arithmetic-re-encoding-of-the-parsimagma-finite-magma-tables/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25822540-packed-arithmetic-re-encoding-of-the-parsimagma-finite-magma-tables",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25822540-packed-arithmetic-re-encoding-of-the-parsimagma-finite-magma-tables/",
       "slides": [],
@@ -9813,7 +9891,10 @@
       "formalization_requests": [],
       "id": "suil-o-2026-nonregular-distance-spectrum",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25618032-a-negative-answer-to-suil-o-s-question-on-three-distance-eigenvalues/",
       "slides": [],
@@ -10701,6 +10782,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2027-01-01T02:16:02.353345924Z",
+  "generated_at": "2027-01-01T05:35:39.155588883Z",
   "schema": "mathesis.materials-index.v1"
 }
