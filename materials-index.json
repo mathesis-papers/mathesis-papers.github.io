@@ -2807,7 +2807,10 @@
       "formalization_requests": [],
       "id": "compatible-fort-collections",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections/",
       "slides": [],
@@ -3760,7 +3763,10 @@
       "formalization_requests": [],
       "id": "fitzgibbons-javaheri-miller-verga-fibonacci-order-levels",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25858677-primes-of-every-fibonacci-fixed-point-order-and-the-question-of-fitzgibbons/",
       "slides": [],
@@ -4005,7 +4011,10 @@
       "formalization_requests": [],
       "id": "glampe-2026-six-period-multipliers",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of/",
       "slides": [],
@@ -4122,7 +4131,10 @@
       "formalization_requests": [],
       "id": "grover-four-eigenvalue-transfer",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25858679-bounds-on-grover-amplitudes-answering-the-four-eigenvalue-question-of/",
       "slides": [],
@@ -10412,6 +10424,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "well-hued-graphs-boyer-problem-one",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25865595-a-matching-criterion-for-well-hued-graphs-solving-problem-1-of-boyer",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25865595-a-matching-criterion-for-well-hued-graphs-solving-problem-1-of-boyer/",
+      "slides": [],
+      "version": 2,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "wesley-2025-four-term-fibonacci-gap",
       "kind": "collected",
       "reading": {
@@ -10809,6 +10833,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2027-01-01T08:45:02.679786681Z",
+  "generated_at": "2027-01-01T11:44:48.452773898Z",
   "schema": "mathesis.materials-index.v1"
 }
