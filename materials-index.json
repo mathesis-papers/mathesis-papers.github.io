@@ -2804,6 +2804,18 @@
       "visualizations": []
     },
     {
+      "formalization_requests": [],
+      "id": "compatible-fort-collections",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25859102-an-answer-to-abiad-and-ghasemi-nezhad-s-question-on-compatible-collections/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
       "formalization_requests": [
         {
           "label": "Theorem 1, Sections 2–3",
@@ -3991,6 +4003,18 @@
     },
     {
       "formalization_requests": [],
+      "id": "glampe-2026-six-period-multipliers",
+      "kind": "collected",
+      "reading": {},
+      "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of",
+      "site_url": "https://papers.trureturing.org/10.5281-zenodo.25862114-polynomial-multipliers-for-gibonacci-sequences-answering-the-question-of/",
+      "slides": [],
+      "version": 1,
+      "videos": [],
+      "visualizations": []
+    },
+    {
+      "formalization_requests": [],
       "id": "goto-sano-four-part-all-rebel",
       "kind": "collected",
       "reading": {
@@ -4895,7 +4919,10 @@
       "formalization_requests": [],
       "id": "hardin229698",
       "kind": "collected",
-      "reading": {},
+      "reading": {
+        "en": "https://papers.trureturing.org/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row/en/",
+        "zh": "https://papers.trureturing.org/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row/zh/"
+      },
       "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row",
       "site_url": "https://papers.trureturing.org/10.5281-zenodo.25852657-sharp-orders-for-hardin-s-two-defect-recurrences-on-five-six-and-seven-row/",
       "slides": [],
@@ -10782,6 +10809,6 @@
       "visualizations": []
     }
   ],
-  "generated_at": "2027-01-01T05:35:39.155588883Z",
+  "generated_at": "2027-01-01T08:45:02.679786681Z",
   "schema": "mathesis.materials-index.v1"
 }
